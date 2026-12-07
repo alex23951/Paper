@@ -8,6 +8,10 @@ Europace (author page read 6 Dec 2026) asks for a landscape graphical abstract t
 findings, sent as a separate file such as graphical_abstract.tiff, figures at 300-500 dpi; the ESC may have it
 redrawn. Every count, rate and Wilson 95% CI drawn here is read from the stored outputs; nothing is recomputed or
 fitted. values_used.csv lists each value with the file it came from. Palette and font are those of figures.py.
+
+7 Dec 2026, after an outside audit: the message of the third panel also says how many of the RBBB-pattern records
+of the primary set come from the aortomitral continuity (two counts read from E5_v1_pattern.csv), because pattern and
+site cannot be separated there. Nothing else in the drawing changes.
 """
 from __future__ import annotations
 
@@ -117,9 +121,16 @@ def load(an_dir, added_dir):
                    take(head, "Normally conducted beats", "normally conducted beats", plain(e7["criteria"][crit]),
                         "summary_added.json (E7)"), "nb", None, False))
 
+    # Site of the RBBB-pattern records of the primary set (E5 record counts), for the message of panel 3.
+    rb_main = int(e5[(MAIN, RB, "berruezo_idt_ge_85")]["n_records"])
+    rb_amc = int(e5[("AMC", RB, "berruezo_idt_ge_85")]["n_records"])
+    used.append(dict(panel="Intrinsicoid deflection time and shortest RS (message)",
+                     row="RBBB-pattern records from the aortomitral continuity", series="primary set",
+                     k=rb_amc, n=rb_main, pct="", lo="", hi="", source="E5_v1_pattern.csv (n_records)"))
+
     counts = dict(qc=summ["n_qc_pass"], primary=cohort["Endocardial"], rvot=cohort["RVOT endocardium"],
                   amc=cohort["AMC"], pulm=cohort["Pulmonary cusps"], aortic=cohort["Aortic cusps"],
-                  summit=cohort["LV summit"], normal=e7["kept_qrs_under_120"])
+                  summit=cohort["LV summit"], normal=e7["kept_qrs_under_120"], rb_main=rb_main, rb_amc=rb_amc)
     return p1, p2, p3, counts, used
 
 
@@ -305,7 +316,7 @@ def draw(p1, p2, p3, c, out_dir):
               "Positive in one in eight of the primary set and in half of aortic-cusp origins", p2),
              ("Intrinsicoid deflection time and shortest RS",
               "In the primary set, seldom positive with an LBBB pattern but positive in about half with an RBBB "
-              "pattern", p3)]
+              f"pattern ({c['rb_amc']} of those {c['rb_main']} from the aortomitral continuity)", p3)]
     tw = fw - 2 * pad
     th = max(pg.height(t, 11.2, tw, "bold") for t, _, _ in finds)
     mh = max(pg.height(m, 9.6, tw) for _, m, _ in finds)
@@ -352,8 +363,8 @@ def main():
         wr.writerows(used)
     print("counts:", counts)
     for u in used:
-        print(f"{u['panel']:<38} {u['row']:<30} {u['series']:<26} {u['k']:>3}/{u['n']:<3} {u['pct']:5.1f} "
-              f"({u['lo']}-{u['hi']})")
+        tail = f"{u['pct']:5.1f} ({u['lo']}-{u['hi']})" if u["pct"] != "" else "(count only)"
+        print(f"{u['panel']:<38} {u['row']:<30} {u['series']:<26} {u['k']:>3}/{u['n']:<3} {tail}")
     print("graphical abstract in", out_dir)
 
 

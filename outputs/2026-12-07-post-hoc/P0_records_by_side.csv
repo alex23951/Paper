@@ -1,0 +1,7 @@
+side,sub_site,records,excluded: no PVC group distinct from the narrowest beats,excluded: origin not labelled,excluded: template QRS < 100 ms (beat picking or fiducial failure),excluded,analysed
+Left,no sub-site label,1,0,1,0,1,0
+Left,sub-site labelled,76,7,0,1,8,68
+Right,no sub-site label,39,2,0,0,2,37
+Right,sub-site labelled,218,4,0,3,7,211
+Left,all,77,7,1,1,9,68
+Right,all,257,6,0,3,9,248

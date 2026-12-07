@@ -11,6 +11,11 @@ every comparator. It shows pseudo-delta >= 34 ms under each rule for the end of 
 the primary set and in the normally conducted beats of E7, beside the rates read by hand in published series
 without an epicardial origin (E1). Every value is read from the stored outputs; nothing is recomputed or fitted.
 Figure 2 is unchanged (figures.py). figures.py stays as run on 26 Oct.
+
+7 Dec 2026, after an outside audit: in Fig 1 the excluded record that the quality-control step reports as
+"origin not labelled" is now shown as "left-sided, no sub-site label". It is a left-sided record with a blank
+sub-site, which fits no origin group; the 39 right-sided records with a blank sub-site are in the RVOT group.
+Only that label changes: the counts are the same, and Fig 3 and Fig 4 come out pixel for pixel as on 5 Dec.
 """
 from __future__ import annotations
 
@@ -52,7 +57,7 @@ def fig_flow(an_dir, out_dir):
     box(30, 45, 50, 6, f"{total} patients with an ablation-confirmed origin\n(Zheng et al. 2020, raw 12-lead ECG)")
     labels = {"no PVC group distinct from the narrowest beats": "no beat group distinct from the narrowest",
               "template QRS < 100 ms (beat picking or fiducial failure)": "template QRS under 100 ms",
-              "origin not labelled": "origin not labelled"}
+              "origin not labelled": "left-sided, no sub-site label"}
     excl = "\n".join(f"{labels.get(k, k)}: {v}" for k, v in reasons.most_common())
     box(76, 34, 44, 11, f"Excluded: {len(summ['qc_fail'])}\n{excl}")
     arrow(30, 42, 30, 28.5)

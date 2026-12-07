@@ -1,0 +1,21 @@
+set,records,criterion,k,n,pct,lo,hi
+Primary set (144),144,berruezo_pdw_ge_34,89,144,61.8,53.7,69.3
+Primary set (144),144,berruezo_idt_ge_85,12,137,8.8,5.1,14.7
+Primary set (144),144,berruezo_srs_ge_121,12,144,8.3,4.8,14.0
+Primary set (144),144,daniels_mdi_ge_055,18,144,12.5,8.1,18.9
+RVOT records with a blank sub-site label,37,berruezo_pdw_ge_34,23,37,62.2,46.1,75.9
+RVOT records with a blank sub-site label,37,berruezo_idt_ge_85,2,35,5.7,1.6,18.6
+RVOT records with a blank sub-site label,37,berruezo_srs_ge_121,2,37,5.4,1.5,17.7
+RVOT records with a blank sub-site label,37,daniels_mdi_ge_055,7,37,18.9,9.5,34.2
+Primary set without them,107,berruezo_pdw_ge_34,66,107,61.7,52.2,70.3
+Primary set without them,107,berruezo_idt_ge_85,10,102,9.8,5.4,17.1
+Primary set without them,107,berruezo_srs_ge_121,10,107,9.3,5.2,16.4
+Primary set without them,107,daniels_mdi_ge_055,11,107,10.3,5.8,17.5
+"RVOT endocardium, sub-site labelled",91,berruezo_pdw_ge_34,51,91,56.0,45.8,65.8
+"RVOT endocardium, sub-site labelled",91,berruezo_idt_ge_85,2,87,2.3,0.6,8.0
+"RVOT endocardium, sub-site labelled",91,berruezo_srs_ge_121,2,91,2.2,0.6,7.7
+"RVOT endocardium, sub-site labelled",91,daniels_mdi_ge_055,5,91,5.5,2.4,12.2
+AMC,16,berruezo_pdw_ge_34,15,16,93.8,71.7,98.9
+AMC,16,berruezo_idt_ge_85,8,15,53.3,30.1,75.2
+AMC,16,berruezo_srs_ge_121,8,16,50.0,28.0,72.0
+AMC,16,daniels_mdi_ge_055,6,16,37.5,18.5,61.4

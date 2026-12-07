@@ -6,7 +6,7 @@ authors:
   - family-names: Roungos
     given-names: Alex
     affiliation: "Herz-Neuro-Zentrum Bodensee (HZNB), Münsterlingen, Switzerland"
-version: "1.0.0"
+version: "1.0.1"
 repository-code: "https://github.com/alex23951/Paper"
 date-released: "2026-12-07"
 doi: "10.5281/zenodo.24925459"

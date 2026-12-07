@@ -213,3 +213,60 @@ q-wave criteria changed. Alex chose to report it ("Add as a post hoc line", deci
 hoc, replaces nothing, and the paper's numbers stay on 0.3.0 with srs_fix.patch. Reported as one short paragraph
 under Results, "Other sensitivity analyses", and the last row of Table S2 (labelled post hoc). Report, hashes and
 per-record changes: rerun-and-port-2026-12-05/REPORT.md.
+
+## Post hoc addendum, 7 Dec 2026, 18:30 UTC: wording corrections and two descriptive checks after an outside audit
+Added after every result had been seen. An outside AI audit of the draft (doc rev 240) and of the public repository
+raised points that Alex chose to have applied ("Yes, all recommended", decision card, 18:16:39 UTC). No stored number
+changes; the main analysis and E1-E8 are untouched, and nothing below is a new criterion or cut-off.
+
+Wording corrections (no analysis):
+- (a) The record excluded as "origin not labelled" is a left-sided record without a sub-site label (ID 1015313). The
+  labels hold 77 left-sided and 257 right-sided records; 40 have no sub-site label (39 right, 1 left). Quality control
+  therefore removed 9 of the 77 left-sided records (8 of the 76 with a sub-site label) and 9 of the 257 right-sided
+  ones. The draft's "8 of the 76 records labelled left-sided" is corrected. Figure 1 is not redrawn; its box "origin
+  not labelled: 1" is explained in the legend.
+- (b) V1 pattern and site cannot be separated: the 15 RBBB-pattern beats of the primary set are 13 AMC and 2 RVOT
+  records, and 32 of the 36 RBBB-pattern non-summit records are AMC or aortic-cusp records, which hold every positive
+  IDT and shortest-RS call of that pattern (E5 output). Said in the abstract, Discussion and Conclusions.
+- (c) The Discussion sentence "The slow start itself is real" is withdrawn. E7 shows that the main rule rarely fires
+  in normally conducted beats; it does not show that the slow start is physiological, and with the reader's onset
+  marks 8 of 40 calls changed (4 each way; E6).
+- (d) The 40 templates of E6 had first been read on 19 Oct 2026 to choose the package's QRS-end rule among four
+  candidates fixed beforehand (notes/A/2026-10-19-qrs-end/PREREG.md and RESULT.md; the rule already in use agreed
+  best with the marks and was kept). They are not an independent check of the automatic QRS end; the paper says so.
+
+Descriptive checks (post hoc, labelled so wherever used):
+- P0: records by labelled side, with and without a sub-site label, and their quality-control status (behind (a)).
+- P1: the primary-set rates recounted from the stored per_record.csv without the 37 analysed RVOT records that have a
+  blank sub-site label.
+- P2: for each analysed record, the steepest precordial slope in the QRS (the denominator of the main pseudo-delta
+  rule) and the largest precordial slope in the first 34 ms after the onset, from the captured segments with the
+  unchanged package, with medians by origin group. Under the main rule, pseudo-delta >= 34 ms is the same statement as
+  "the early slope stays below 30 % of the steepest slope"; the script asserts this, and the stored pseudo-delta, for
+  every record. The audit proposed these two quantities after computing them itself; they are reported as a reading
+  of the main rule.
+Code: code/analysis/zheng_paper/posthoc_2026_12_07.py. Outputs: amendment-2026-12-07-posthoc/ (P0_records_by_side.csv,
+P1_blank_subsite_recount.csv, P2_slopes_per_record.csv, P2_slopes_by_group.csv, summary_posthoc.json).
+
+Later the same day (19:00 UTC), still post hoc and with no stored number changing:
+- Figure 1 is redrawn after all, with one label changed: the box line "origin not labelled: 1" now reads "left-sided,
+  no sub-site label: 1" (figures_reframed.py, label map only). This replaces the last sentence of (a). The counts are
+  the same, the new PNG differs from the 5 Dec one only in that text line, and Figures 3 and 4 come out pixel for
+  pixel as on 5 Dec. File: amendment-2026-12-07-posthoc/figures/fig1_flow.png and .pdf; the 5 Dec files stay in
+  amendment-2026-12-05-controls/figures/.
+- The message of the graphical abstract's third panel now ends "(13 of those 15 from the aortomitral continuity)",
+  behind (b). graphical_abstract.py reads both counts from the E5 output; one row is added to values_used.csv.
+- P3, behind (d): the four QRS-end candidates of 19 Oct against the author's marks, recomputed from the stored
+  per-beat file of that reading (notes/A/2026-10-19-qrs-end/calibration/per_beat.csv) and checked against its stored
+  summary. Median absolute difference of the latest QRS end in any lead: 5.0 ms for the rule in use (35 of 40 within
+  10 ms), 12.75 ms at 5 %, 20.75 ms at 2.5 % and 12.75 ms for the per-lead rule. The choice rule fixed on 19 Oct
+  (smallest median absolute difference; a tie within 1 ms goes to the earlier candidate) gives the rule in use, so no
+  measurement changed. Methods S4 of the paper quotes these four values. Code:
+  code/analysis/zheng_paper/posthoc_qrs_end_choice_2026_12_07.py; outputs P3_qrs_end_candidates.csv and
+  summary_qrs_end_choice.json in amendment-2026-12-07-posthoc/.
+- The per-beat file of 19 Oct is the READER_PER_BEAT_CSV input of added_controls.py (E6). It was missing from the
+  public repository and goes into it, with its stored summary, with the release that carries these checks.
+- In the paper, (b) is carried in the abstract only as "(13 from the aortomitral continuity)", within the 250-word
+  limit; Results, Discussion and Conclusions say that pattern and site cannot be separated. For (c), the Discussion
+  paragraph quotes the P2 medians of the AMC and RVOT records; all groups are in Results S6 of the Supplement.
+Every change to the draft is listed in audit-fixes-2026-12-07/CHANGES.md (doc revision 241 to 279).

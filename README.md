@@ -9,19 +9,29 @@ Switzerland), submitted to EP Europace.
 - `code/`: the analysis scripts. `code/vendor/` holds unmodified copies of the measurement package
   ecg_depth_criteria 0.3.0 and its scoring scripts; `code/srs_fix.patch` and `code/vendor_srsfix/` hold the
   shortest-RS correction of 27 Oct 2026. `code/README.md` lists every run step, with the dated additions.
-- `plan/analysis-plan.md`: the analysis plan fixed on 26 Oct 2026, with its dated amendments (27 Oct and
-  5 Dec 2026). The analyses added on 5 Dec 2026 are exploratory; those added after results had been seen are
-  marked post hoc in the plan and in the article.
+- `plan/analysis-plan.md`: the analysis plan fixed on 26 Oct 2026, with its dated amendments (27 Oct, 5 Dec and
+  7 Dec 2026). The analyses added on 5 Dec 2026 are exploratory; those added after results had been seen, and the
+  checks of 7 Dec 2026, are marked post hoc in the plan and in the article.
 - `outputs/2026-10-27-shortest-rs-corrected/`: the main results reported in the article.
 - `outputs/2026-12-05-added-analyses/`: the analyses added on 5 Dec 2026 (fiducial shifts, a second onset rule,
   the pseudo-delta at fixed slopes, V1 pattern, reader marks, normally conducted beats), with their figures.
+- `outputs/2026-12-07-post-hoc/`: the post hoc checks of 7 Dec 2026, made after an outside audit of the draft:
+  records by side and sub-site label (P0), the primary-set rates without the records that have a blank sub-site
+  label (P1), the two slopes behind the main pseudo-delta rule (P2) and the four QRS-end candidates of 19 Oct 2026
+  against the author's marks (P3). Its `figures/` folder holds Figure 1 of the article, which differs from the
+  5 Dec file in one label.
+- `inputs/reader-marks-2026-10-19/`: the author's blinded marks on 40 templates, which `code/added_controls.py`
+  reads for the reader analysis (E6); its README says what the marks were first made for.
 - `outputs/2026-10-26-first-run/`: the first run, before the shortest-RS correction (kept for the record).
-- `outputs/graphical-abstract/`: the graphical abstract and the values it shows.
+- `outputs/graphical-abstract/`: the graphical abstract and the values it shows (one sentence of its third panel
+  was corrected on 7 Dec 2026).
 - `docs/rerun-2026-12-05/`: a clean rerun from a fresh download, in which every output file was byte-identical,
   and the post hoc port to ecg_depth_criteria 0.4.1.
 
 Paths in `code/README.md`, the plan and the reports that start with `notes/R/2026-10-26-zheng-paper/` refer to the
-project folder the work was done in. In this repository those files are under `plan/`, `outputs/` and `docs/`.
+project folder the work was done in. In this repository those files are under `plan/`, `outputs/` and `docs/`
+(`amendment-2026-12-07-posthoc/` is `outputs/2026-12-07-post-hoc/`), and `notes/A/2026-10-19-qrs-end/calibration/`
+is `inputs/reader-marks-2026-10-19/`.
 
 ## Data
 The ECGs are not included. They are public under a CC0 waiver at figshare (collection
@@ -29,9 +39,9 @@ The ECGs are not included. They are public under a CC0 waiver at figshare (colle
 `code/README.md` gives the file names and their MD5 checksums.
 
 ## Reproducing the results
-Python 3 with numpy, scipy, matplotlib, openpyxl and Pillow. The rerun of 5 Dec 2026 used Python 3.13.18,
-numpy 2.5.3, scipy 1.18.1 and matplotlib 3.11.2. Follow the numbered steps in `code/README.md`; run Python with
-`-I -B` and keep the downloaded data in a folder of its own.
+Python 3 with numpy, scipy, matplotlib, openpyxl and Pillow. The rerun of 5 Dec 2026 and the checks of 7 Dec 2026
+used Python 3.13.18, numpy 2.5.3, scipy 1.18.1 and matplotlib 3.11.2. Follow the numbered steps in
+`code/README.md`; run Python with `-I -B` and keep the downloaded data in a folder of its own.
 
 ## Not included
 The blinded reader set (60 templates and its key) stays private until two readers have marked it.
@@ -40,11 +50,19 @@ The blinded reader set (60 templates and its key) stays private until two reader
 The code, analyses, figures and first draft were produced with an AI assistant (Claude, Anthropic) under the
 author's direction; the article's Acknowledgements give the details.
 
+## Releases
+- 1.0.1 (7 Dec 2026): post hoc checks after an outside audit of the draft (`code/posthoc_2026_12_07.py`,
+  `code/posthoc_qrs_end_choice_2026_12_07.py`, `outputs/2026-12-07-post-hoc/`, plan addendum of 7 Dec 2026); the
+  author's marks of 19 Oct 2026, which `code/added_controls.py` needs and release 1.0.0 lacked
+  (`inputs/reader-marks-2026-10-19/`); one label corrected in Figure 1 (`code/figures_reframed.py`) and one sentence
+  in the graphical abstract (`code/graphical_abstract.py`). No number of release 1.0.0 changed.
+- 1.0.0 (7 Dec 2026): first release.
+
 ## Licence
 Code: MIT (see `LICENSE`). Plan, outputs and documents: CC BY 4.0. The ECG data keep their CC0 waiver.
 
 ## Citation
-Please cite the article and this archive. Release 1.0.0 is archived at Zenodo:
-https://doi.org/10.5281/zenodo.24925460 (all versions: https://doi.org/10.5281/zenodo.24925459). See `CITATION.cff`.
+Please cite the article and this archive. Every release is archived at Zenodo; all versions:
+https://doi.org/10.5281/zenodo.24925459. Release 1.0.0: https://doi.org/10.5281/zenodo.24925460. See `CITATION.cff`.
 
 Repository: https://github.com/alex23951/Paper

@@ -66,3 +66,27 @@ Report, hashes and per-record changes: notes/R/2026-10-26-zheng-paper/rerun-and-
 not -I, because it imports figures.py for the style). Every count, rate and Wilson CI is read from the stored outputs;
 nothing is recomputed. Writes graphical_abstract.png (300 dpi), .pdf, .tiff (500 dpi, LZW) and values_used.csv.
 Output: notes/R/2026-10-26-zheng-paper/graphical-abstract.
+
+## 7 Dec 2026: post hoc checks after an outside audit (descriptive; no stored number changes)
+Plan: the section "Post hoc addendum, 7 Dec 2026" of notes/R/2026-10-26-zheng-paper/analysis-plan.md (P0-P2).
+`python3 -I -B posthoc_2026_12_07.py DIAGNOSIS_JSON rerun/results.json captured ANALYSIS_DIR/per_record.csv OUT_DIR vendor_srsfix`
+(DIAGNOSIS_JSON = the output of xlsx_to_json.py; ANALYSIS_DIR = amendment-2026-10-27-srs/outputs.) It writes the
+records by side and sub-site label (P0), the primary-set rates without the RVOT records that have a blank sub-site
+label (P1), and the two slopes that decide pseudo-delta >= 34 ms under the main rule, per record and by group (P2).
+It asserts that the stored pseudo-delta and its call are reproduced for every record. Two runs gave identical files.
+Outputs: notes/R/2026-10-26-zheng-paper/amendment-2026-12-07-posthoc (a few seconds).
+
+P3 (same addendum, "Later the same day"): the four QRS-end candidates of 19 Oct 2026 against the author's marks.
+`python3 -I -B posthoc_qrs_end_choice_2026_12_07.py READER_PER_BEAT_CSV STORED_SUMMARY_JSON OUT_DIR`
+(READER_PER_BEAT_CSV = notes/A/2026-10-19-qrs-end/calibration/per_beat.csv, the same file added_controls.py reads for
+E6; STORED_SUMMARY_JSON = summary.json beside it.) It recomputes the difference of each candidate's QRS end from the
+reader's, asserts that every statistic equals the stored 19 Oct value, applies the choice rule fixed that day and
+writes P3_qrs_end_candidates.csv and summary_qrs_end_choice.json. Two runs gave identical files.
+
+Figures after the audit (7 Dec 2026). `figures_reframed.py` now shows the excluded record that the quality-control
+step reports as "origin not labelled" as "left-sided, no sub-site label" in Figure 1; nothing else changed, and
+Figures 3 and 4 come out pixel for pixel as on 5 Dec (script sha256 before 475f265a...1f30, after d93c3730...c1e4;
+new Figure 1 in notes/R/2026-10-26-zheng-paper/amendment-2026-12-07-posthoc/figures/, the 5 Dec files unchanged in
+amendment-2026-12-05-controls/figures/). `graphical_abstract.py` adds to the message of its third panel how many of
+the RBBB-pattern records of the primary set come from the aortomitral continuity (13 of 15, read from the E5 output);
+hashes in notes/R/2026-10-26-zheng-paper/graphical-abstract/README.md.

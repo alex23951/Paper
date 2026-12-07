@@ -56,13 +56,15 @@ author's direction; the article's Acknowledgements give the details.
   author's marks of 19 Oct 2026, which `code/added_controls.py` needs and release 1.0.0 lacked
   (`inputs/reader-marks-2026-10-19/`); one label corrected in Figure 1 (`code/figures_reframed.py`) and one sentence
   in the graphical abstract (`code/graphical_abstract.py`). No number of release 1.0.0 changed.
-- 1.0.0 (7 Dec 2026): first release.
+  Archive: https://doi.org/10.5281/zenodo.24953583.
+- 1.0.0 (7 Dec 2026): first release. Archive: https://doi.org/10.5281/zenodo.24925460.
 
 ## Licence
 Code: MIT (see `LICENSE`). Plan, outputs and documents: CC BY 4.0. The ECG data keep their CC0 waiver.
 
 ## Citation
 Please cite the article and this archive. Every release is archived at Zenodo; all versions:
-https://doi.org/10.5281/zenodo.24925459. Release 1.0.0: https://doi.org/10.5281/zenodo.24925460. See `CITATION.cff`.
+https://doi.org/10.5281/zenodo.24925459. Release 1.0.1: https://doi.org/10.5281/zenodo.24953583. Release 1.0.0:
+https://doi.org/10.5281/zenodo.24925460. See `CITATION.cff`.
 
 Repository: https://github.com/alex23951/Paper

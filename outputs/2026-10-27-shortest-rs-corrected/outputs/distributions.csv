@@ -1,0 +1,50 @@
+measure,group,n,median,q1,q3,min,max
+qrs_duration_any_lead_ms,Endocardial,144,145.75,132.5,161.75,101.5,281.0
+qrs_duration_any_lead_ms,RVOT endocardium,128,146.5,132.875,165.0,101.5,281.0
+qrs_duration_any_lead_ms,AMC,16,139.0,129.0,149.875,119.0,169.5
+qrs_duration_any_lead_ms,Pulmonary cusps,120,147.5,132.25,163.0,107.0,218.0
+qrs_duration_any_lead_ms,Aortic cusps,48,140.75,130.0,148.625,108.5,184.5
+qrs_duration_any_lead_ms,All non-summit,312,145.75,131.5,158.25,101.5,281.0
+qrs_duration_any_lead_ms,LV summit,4,148.5,145.5,150.875,142.5,152.0
+qrs_duration_ms,Endocardial,144,144.75,132.0,162.5,101.0,280.5
+qrs_duration_ms,RVOT endocardium,128,146.5,133.0,164.25,101.0,280.5
+qrs_duration_ms,AMC,16,135.5,123.25,144.375,114.0,169.5
+qrs_duration_ms,Pulmonary cusps,120,146.5,131.875,163.125,106.5,217.0
+qrs_duration_ms,Aortic cusps,48,140.0,127.875,147.5,108.0,182.0
+qrs_duration_ms,All non-summit,312,144.75,131.0,158.0,101.0,280.5
+qrs_duration_ms,LV summit,4,146.25,143.5,149.375,142.0,152.0
+pseudo_delta_ms,Endocardial,144,41.5,26.5,56.0,0.0,113.5
+pseudo_delta_ms,RVOT endocardium,128,37.25,25.875,53.5,0.0,101.5
+pseudo_delta_ms,AMC,16,59.0,50.375,67.5,23.5,113.5
+pseudo_delta_ms,Pulmonary cusps,120,41.0,29.25,53.75,0.0,94.0
+pseudo_delta_ms,Aortic cusps,48,64.5,42.25,73.75,14.5,110.5
+pseudo_delta_ms,All non-summit,312,43.0,30.0,59.625,0.0,113.5
+pseudo_delta_ms,LV summit,4,69.5,62.125,84.0,59.5,108.0
+idt_v2_ms,Endocardial,137,40.0,30.0,56.0,5.5,146.5
+idt_v2_ms,RVOT endocardium,122,37.25,29.5,50.625,5.5,146.5
+idt_v2_ms,AMC,15,91.0,73.25,98.25,56.0,116.5
+idt_v2_ms,Pulmonary cusps,115,39.0,25.5,48.5,0.0,127.5
+idt_v2_ms,Aortic cusps,47,62.5,50.25,78.25,15.5,119.0
+idt_v2_ms,All non-summit,299,43.0,30.0,57.5,0.0,146.5
+idt_v2_ms,LV summit,4,80.5,72.375,87.375,66.0,90.0
+srs_ms,Endocardial,144,90.0,77.875,101.125,25.0,163.5
+srs_ms,RVOT endocardium,128,88.25,76.0,97.5,25.0,127.5
+srs_ms,AMC,16,121.0,108.625,130.625,86.0,163.5
+srs_ms,Pulmonary cusps,120,88.25,74.5,100.375,22.0,140.0
+srs_ms,Aortic cusps,48,107.0,96.75,118.375,65.5,157.0
+srs_ms,All non-summit,312,92.5,78.5,103.5,22.0,163.5
+srs_ms,LV summit,4,125.5,108.125,144.875,107.0,152.0
+mdi_daniels,Endocardial,144,0.424,0.368,0.507,0.251,0.759
+mdi_daniels,RVOT endocardium,128,0.415,0.36,0.486,0.251,0.759
+mdi_daniels,AMC,16,0.537,0.482,0.578,0.412,0.695
+mdi_daniels,Pulmonary cusps,120,0.437,0.361,0.521,0.251,0.758
+mdi_daniels,Aortic cusps,48,0.552,0.452,0.604,0.302,0.681
+mdi_daniels,All non-summit,312,0.443,0.374,0.531,0.251,0.759
+mdi_daniels,LV summit,4,0.531,0.525,0.551,0.512,0.607
+mdi_valles,Endocardial,144,0.431,0.37,0.511,0.251,0.761
+mdi_valles,RVOT endocardium,128,0.417,0.36,0.485,0.251,0.761
+mdi_valles,AMC,16,0.565,0.486,0.596,0.417,0.699
+mdi_valles,Pulmonary cusps,120,0.438,0.363,0.525,0.252,0.762
+mdi_valles,Aortic cusps,48,0.563,0.462,0.61,0.302,0.681
+mdi_valles,All non-summit,312,0.445,0.375,0.538,0.251,0.762
+mdi_valles,LV summit,4,0.536,0.527,0.559,0.519,0.609

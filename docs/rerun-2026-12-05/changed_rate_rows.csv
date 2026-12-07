@@ -1,0 +1,163 @@
+file,package,...row as in the file (see the file's own header)
+rates_by_group.csv,0.3.0+srsfix,Endocardial,valles_q_lead_I,secondary,144,43,29.9,23.0,37.8
+rates_by_group.csv,0.4.1,Endocardial,valles_q_lead_I,secondary,144,32,22.2,16.2,29.7
+rates_by_group.csv,0.3.0+srsfix,Endocardial,valles_4step,secondary,144,52,36.1,28.7,44.2
+rates_by_group.csv,0.4.1,Endocardial,valles_4step,secondary,144,45,31.2,24.2,39.2
+rates_by_group.csv,0.3.0+srsfix,Endocardial,piers_q_I,secondary,143,42,29.4,22.5,37.3
+rates_by_group.csv,0.4.1,Endocardial,piers_q_I,secondary,143,31,21.7,15.7,29.1
+rates_by_group.csv,0.3.0+srsfix,RVOT endocardium,valles_q_lead_I,secondary,128,41,32.0,24.6,40.5
+rates_by_group.csv,0.4.1,RVOT endocardium,valles_q_lead_I,secondary,128,31,24.2,17.6,32.3
+rates_by_group.csv,0.3.0+srsfix,RVOT endocardium,valles_4step,secondary,128,46,35.9,28.1,44.5
+rates_by_group.csv,0.4.1,RVOT endocardium,valles_4step,secondary,128,39,30.5,23.2,38.9
+rates_by_group.csv,0.3.0+srsfix,RVOT endocardium,piers_q_I,secondary,127,40,31.5,24.1,40.0
+rates_by_group.csv,0.4.1,RVOT endocardium,piers_q_I,secondary,127,30,23.6,17.1,31.7
+rates_by_group.csv,0.3.0+srsfix,AMC,valles_q_lead_I,secondary,16,2,12.5,3.5,36.0
+rates_by_group.csv,0.4.1,AMC,valles_q_lead_I,secondary,16,1,6.2,1.1,28.3
+rates_by_group.csv,0.3.0+srsfix,AMC,piers_q_I,secondary,16,2,12.5,3.5,36.0
+rates_by_group.csv,0.4.1,AMC,piers_q_I,secondary,16,1,6.2,1.1,28.3
+rates_by_group.csv,0.3.0+srsfix,Pulmonary cusps,valles_q_lead_I,secondary,120,40,33.3,25.5,42.2
+rates_by_group.csv,0.4.1,Pulmonary cusps,valles_q_lead_I,secondary,120,31,25.8,18.8,34.3
+rates_by_group.csv,0.3.0+srsfix,Pulmonary cusps,valles_no_inferior_q,secondary,120,119,99.2,95.4,99.9
+rates_by_group.csv,0.4.1,Pulmonary cusps,valles_no_inferior_q,secondary,120,118,98.3,94.1,99.5
+rates_by_group.csv,0.3.0+srsfix,Pulmonary cusps,valles_4step,secondary,120,51,42.5,34.0,51.4
+rates_by_group.csv,0.4.1,Pulmonary cusps,valles_4step,secondary,120,45,37.5,29.4,46.4
+rates_by_group.csv,0.3.0+srsfix,Pulmonary cusps,piers_q_I,secondary,119,40,33.6,25.8,42.5
+rates_by_group.csv,0.4.1,Pulmonary cusps,piers_q_I,secondary,119,31,26.1,19.0,34.6
+rates_by_group.csv,0.3.0+srsfix,Pulmonary cusps,piers_abs_q_inf,secondary,119,118,99.2,95.4,99.9
+rates_by_group.csv,0.4.1,Pulmonary cusps,piers_abs_q_inf,secondary,119,117,98.3,94.1,99.5
+rates_by_group.csv,0.3.0+srsfix,Aortic cusps,valles_q_lead_I,secondary,48,6,12.5,5.9,24.7
+rates_by_group.csv,0.4.1,Aortic cusps,valles_q_lead_I,secondary,48,2,4.2,1.2,14.0
+rates_by_group.csv,0.3.0+srsfix,Aortic cusps,piers_q_I,secondary,48,6,12.5,5.9,24.7
+rates_by_group.csv,0.4.1,Aortic cusps,piers_q_I,secondary,48,2,4.2,1.2,14.0
+rates_by_group.csv,0.3.0+srsfix,All non-summit,valles_q_lead_I,secondary,312,89,28.5,23.8,33.8
+rates_by_group.csv,0.4.1,All non-summit,valles_q_lead_I,secondary,312,65,20.8,16.7,25.7
+rates_by_group.csv,0.3.0+srsfix,All non-summit,valles_no_inferior_q,secondary,312,308,98.7,96.8,99.5
+rates_by_group.csv,0.4.1,All non-summit,valles_no_inferior_q,secondary,312,307,98.4,96.3,99.3
+rates_by_group.csv,0.3.0+srsfix,All non-summit,valles_4step,secondary,312,123,39.4,34.2,44.9
+rates_by_group.csv,0.4.1,All non-summit,valles_4step,secondary,312,110,35.3,30.2,40.7
+rates_by_group.csv,0.3.0+srsfix,All non-summit,piers_q_I,secondary,310,88,28.4,23.7,33.6
+rates_by_group.csv,0.4.1,All non-summit,piers_q_I,secondary,310,64,20.6,16.5,25.5
+rates_by_group.csv,0.3.0+srsfix,All non-summit,piers_abs_q_inf,secondary,310,307,99.0,97.2,99.7
+rates_by_group.csv,0.4.1,All non-summit,piers_abs_q_inf,secondary,310,306,98.7,96.7,99.5
+sensitivity.csv,0.3.0+srsfix,Main,Endocardial,valles_q_lead_I,144,43,29.9,23.0,37.8
+sensitivity.csv,0.4.1,Main,Endocardial,valles_q_lead_I,144,32,22.2,16.2,29.7
+sensitivity.csv,0.3.0+srsfix,Main,Endocardial,valles_4step,144,52,36.1,28.7,44.2
+sensitivity.csv,0.4.1,Main,Endocardial,valles_4step,144,45,31.2,24.2,39.2
+sensitivity.csv,0.3.0+srsfix,Main,Endocardial,piers_q_I,143,42,29.4,22.5,37.3
+sensitivity.csv,0.4.1,Main,Endocardial,piers_q_I,143,31,21.7,15.7,29.1
+sensitivity.csv,0.3.0+srsfix,Main,All non-summit,valles_q_lead_I,312,89,28.5,23.8,33.8
+sensitivity.csv,0.4.1,Main,All non-summit,valles_q_lead_I,312,65,20.8,16.7,25.7
+sensitivity.csv,0.3.0+srsfix,Main,All non-summit,valles_no_inferior_q,312,308,98.7,96.8,99.5
+sensitivity.csv,0.4.1,Main,All non-summit,valles_no_inferior_q,312,307,98.4,96.3,99.3
+sensitivity.csv,0.3.0+srsfix,Main,All non-summit,valles_4step,312,123,39.4,34.2,44.9
+sensitivity.csv,0.4.1,Main,All non-summit,valles_4step,312,110,35.3,30.2,40.7
+sensitivity.csv,0.3.0+srsfix,Main,All non-summit,piers_q_I,310,88,28.4,23.7,33.6
+sensitivity.csv,0.4.1,Main,All non-summit,piers_q_I,310,64,20.6,16.5,25.5
+sensitivity.csv,0.3.0+srsfix,Main,All non-summit,piers_abs_q_inf,310,307,99.0,97.2,99.7
+sensitivity.csv,0.4.1,Main,All non-summit,piers_abs_q_inf,310,306,98.7,96.7,99.5
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,Endocardial,valles_q_lead_I,136,40,29.4,22.4,37.6
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,Endocardial,valles_q_lead_I,136,31,22.8,16.5,30.5
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,Endocardial,valles_4step,136,49,36.0,28.4,44.4
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,Endocardial,valles_4step,136,43,31.6,24.4,39.8
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,Endocardial,piers_q_I,135,39,28.9,21.9,37.0
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,Endocardial,piers_q_I,135,30,22.2,16.0,29.9
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,All non-summit,valles_q_lead_I,296,83,28.0,23.2,33.4
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,All non-summit,valles_q_lead_I,296,63,21.3,17.0,26.3
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,All non-summit,valles_no_inferior_q,296,293,99.0,97.1,99.7
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,All non-summit,valles_no_inferior_q,296,292,98.6,96.6,99.5
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,All non-summit,valles_4step,296,115,38.9,33.5,44.5
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,All non-summit,valles_4step,296,105,35.5,30.2,41.1
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,All non-summit,piers_q_I,294,82,27.9,23.1,33.3
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,All non-summit,piers_q_I,294,62,21.1,16.8,26.1
+sensitivity.csv,0.3.0+srsfix,S1 single-beat templates dropped,All non-summit,piers_abs_q_inf,294,292,99.3,97.6,99.8
+sensitivity.csv,0.4.1,S1 single-beat templates dropped,All non-summit,piers_abs_q_inf,294,291,99.0,97.0,99.7
+sensitivity.csv,0.3.0+srsfix,S2 onset-at-window-end records dropped,Endocardial,valles_q_lead_I,111,38,34.2,26.1,43.5
+sensitivity.csv,0.4.1,S2 onset-at-window-end records dropped,Endocardial,valles_q_lead_I,111,29,26.1,18.9,35.0
+sensitivity.csv,0.3.0+srsfix,S2 onset-at-window-end records dropped,Endocardial,valles_4step,111,42,37.8,29.4,47.1
+sensitivity.csv,0.4.1,S2 onset-at-window-end records dropped,Endocardial,valles_4step,111,35,31.5,23.6,40.7
+sensitivity.csv,0.3.0+srsfix,S2 onset-at-window-end records dropped,Endocardial,piers_q_I,110,37,33.6,25.5,42.9
+sensitivity.csv,0.4.1,S2 onset-at-window-end records dropped,Endocardial,piers_q_I,110,28,25.5,18.2,34.3
+sensitivity.csv,0.3.0+srsfix,S2 onset-at-window-end records dropped,All non-summit,valles_q_lead_I,226,68,30.1,24.5,36.4
+sensitivity.csv,0.4.1,S2 onset-at-window-end records dropped,All non-summit,valles_q_lead_I,226,54,23.9,18.8,29.9
+sensitivity.csv,0.3.0+srsfix,S2 onset-at-window-end records dropped,All non-summit,valles_4step,226,83,36.7,30.7,43.2
+sensitivity.csv,0.4.1,S2 onset-at-window-end records dropped,All non-summit,valles_4step,226,74,32.7,27.0,39.1
+sensitivity.csv,0.3.0+srsfix,S2 onset-at-window-end records dropped,All non-summit,piers_q_I,224,67,29.9,24.3,36.2
+sensitivity.csv,0.4.1,S2 onset-at-window-end records dropped,All non-summit,piers_q_I,224,53,23.7,18.6,29.6
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),Endocardial,valles_q_lead_I,144,55,38.2,30.7,46.3
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),Endocardial,valles_q_lead_I,144,29,20.1,14.4,27.4
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),Endocardial,valles_4step,144,61,42.4,34.6,50.5
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),Endocardial,valles_4step,144,44,30.6,23.6,38.5
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),Endocardial,piers_q_I,143,54,37.8,30.2,45.9
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),Endocardial,piers_q_I,143,29,20.3,14.5,27.6
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,valles_q_lead_I,312,119,38.1,32.9,43.6
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,valles_q_lead_I,312,60,19.2,15.2,24.0
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,valles_no_inferior_q,312,309,99.0,97.2,99.7
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,valles_no_inferior_q,312,308,98.7,96.8,99.5
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,valles_4step,312,144,46.2,40.7,51.7
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,valles_4step,312,106,34.0,28.9,39.4
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,piers_q_I,310,118,38.1,32.8,43.6
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,piers_q_I,310,60,19.4,15.3,24.1
+sensitivity.csv,0.3.0+srsfix,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,piers_abs_q_inf,310,308,99.4,97.7,99.8
+sensitivity.csv,0.4.1,S3 0.05 uV per unit (QC pass 316 of 316),All non-summit,piers_abs_q_inf,310,307,99.0,97.2,99.7
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,valles_q_lead_I,144,30,20.8,15.0,28.2
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,valles_q_lead_I,144,29,20.1,14.4,27.4
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,valles_no_inferior_q,144,140,97.2,93.1,98.9
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,valles_no_inferior_q,144,141,97.9,94.1,99.3
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,valles_4step,144,43,29.9,23.0,37.8
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,valles_4step,144,44,30.6,23.6,38.5
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,piers_q_I,143,29,20.3,14.5,27.6
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,piers_q_I,143,28,19.6,13.9,26.8
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,piers_abs_q_inf,143,140,97.9,94.0,99.3
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),Endocardial,piers_abs_q_inf,143,141,98.6,95.0,99.6
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,valles_q_lead_I,312,68,21.8,17.6,26.7
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,valles_q_lead_I,312,59,18.9,15.0,23.6
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,valles_no_inferior_q,312,305,97.8,95.4,98.9
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,valles_no_inferior_q,312,307,98.4,96.3,99.3
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,valles_4step,312,110,35.3,30.2,40.7
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,valles_4step,312,105,33.7,28.6,39.1
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,piers_q_I,310,67,21.6,17.4,26.5
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,piers_q_I,310,58,18.7,14.8,23.4
+sensitivity.csv,0.3.0+srsfix,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,piers_abs_q_inf,310,304,98.1,95.8,99.1
+sensitivity.csv,0.4.1,S3 0.2 uV per unit (QC pass 316 of 316),All non-summit,piers_abs_q_inf,310,306,98.7,96.7,99.5
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,Endocardial,valles_q_lead_I,143,43,30.1,23.2,38.0
+sensitivity.csv,0.4.1,S7 PVC records only,Endocardial,valles_q_lead_I,143,32,22.4,16.3,29.9
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,Endocardial,valles_4step,143,52,36.4,28.9,44.5
+sensitivity.csv,0.4.1,S7 PVC records only,Endocardial,valles_4step,143,45,31.5,24.4,39.5
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,Endocardial,piers_q_I,142,42,29.6,22.7,37.5
+sensitivity.csv,0.4.1,S7 PVC records only,Endocardial,piers_q_I,142,31,21.8,15.8,29.3
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,All non-summit,valles_q_lead_I,308,88,28.6,23.8,33.9
+sensitivity.csv,0.4.1,S7 PVC records only,All non-summit,valles_q_lead_I,308,64,20.8,16.6,25.7
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,All non-summit,valles_no_inferior_q,308,304,98.7,96.7,99.5
+sensitivity.csv,0.4.1,S7 PVC records only,All non-summit,valles_no_inferior_q,308,303,98.4,96.3,99.3
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,All non-summit,valles_4step,308,122,39.6,34.3,45.2
+sensitivity.csv,0.4.1,S7 PVC records only,All non-summit,valles_4step,308,109,35.4,30.3,40.9
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,All non-summit,piers_q_I,306,87,28.4,23.7,33.7
+sensitivity.csv,0.4.1,S7 PVC records only,All non-summit,piers_q_I,306,63,20.6,16.4,25.5
+sensitivity.csv,0.3.0+srsfix,S7 PVC records only,All non-summit,piers_abs_q_inf,306,303,99.0,97.2,99.7
+sensitivity.csv,0.4.1,S7 PVC records only,All non-summit,piers_abs_q_inf,306,302,98.7,96.7,99.5
+sensitivity.csv,0.3.0+srsfix,S5 IDT to the largest V2 R wave,Endocardial,valles_4step,144,52,36.1,28.7,44.2
+sensitivity.csv,0.4.1,S5 IDT to the largest V2 R wave,Endocardial,valles_4step,144,45,31.2,24.2,39.2
+sensitivity.csv,0.3.0+srsfix,S5 IDT to the largest V2 R wave,All non-summit,valles_4step,312,123,39.4,34.2,44.9
+sensitivity.csv,0.4.1,S5 IDT to the largest V2 R wave,All non-summit,valles_4step,312,110,35.3,30.2,40.7
+sensitivity.csv,0.3.0+srsfix,S6 Valles inferior q in any inferior lead,Endocardial,valles_no_inferior_q,144,135,93.8,88.5,96.7
+sensitivity.csv,0.4.1,S6 Valles inferior q in any inferior lead,Endocardial,valles_no_inferior_q,144,137,95.1,90.3,97.6
+sensitivity.csv,0.3.0+srsfix,S6 Valles inferior q in any inferior lead,Endocardial,valles_4step,144,52,36.1,28.7,44.2
+sensitivity.csv,0.4.1,S6 Valles inferior q in any inferior lead,Endocardial,valles_4step,144,45,31.2,24.2,39.2
+sensitivity.csv,0.3.0+srsfix,S6 Valles inferior q in any inferior lead,All non-summit,valles_no_inferior_q,312,293,93.9,90.7,96.1
+sensitivity.csv,0.4.1,S6 Valles inferior q in any inferior lead,All non-summit,valles_no_inferior_q,312,299,95.8,93.0,97.5
+sensitivity.csv,0.3.0+srsfix,S6 Valles inferior q in any inferior lead,All non-summit,valles_4step,312,119,38.1,32.9,43.6
+sensitivity.csv,0.4.1,S6 Valles inferior q in any inferior lead,All non-summit,valles_4step,312,109,34.9,29.9,40.4
+sensitivity.csv,0.3.0+srsfix,S8 pseudo-delta end at 20% of steepest slope,Endocardial,valles_4step,144,50,34.7,27.4,42.8
+sensitivity.csv,0.4.1,S8 pseudo-delta end at 20% of steepest slope,Endocardial,valles_4step,144,43,29.9,23.0,37.8
+sensitivity.csv,0.3.0+srsfix,S8 pseudo-delta end at 20% of steepest slope,All non-summit,valles_4step,312,116,37.2,32.0,42.7
+sensitivity.csv,0.4.1,S8 pseudo-delta end at 20% of steepest slope,All non-summit,valles_4step,312,102,32.7,27.7,38.1
+sensitivity.csv,0.3.0+srsfix,S8 pseudo-delta end at 40% of steepest slope,Endocardial,valles_4step,144,58,40.3,32.6,48.4
+sensitivity.csv,0.4.1,S8 pseudo-delta end at 40% of steepest slope,Endocardial,valles_4step,144,51,35.4,28.1,43.5
+sensitivity.csv,0.3.0+srsfix,S8 pseudo-delta end at 40% of steepest slope,All non-summit,valles_4step,312,140,44.9,39.4,50.4
+sensitivity.csv,0.4.1,S8 pseudo-delta end at 40% of steepest slope,All non-summit,valles_4step,312,127,40.7,35.4,46.2
+derivation_comparison.csv,0.3.0+srsfix,valles_q_lead_I,secondary,43,144,29.9,23.0,37.8,4.0,exact binomial vs published specificity,1.3499753794028398e-25,67 endocardial pace maps (NICM),"Valles 2010, published specificity",,,,,
+derivation_comparison.csv,0.4.1,valles_q_lead_I,secondary,32,144,22.2,16.2,29.7,4.0,exact binomial vs published specificity,2.370071543947287e-15,67 endocardial pace maps (NICM),"Valles 2010, published specificity",,,,,
+derivation_comparison.csv,0.3.0+srsfix,valles_4step,secondary,52,144,36.1,28.7,44.2,12.5,Fisher exact,0.262441194327507,8 endocardial VTs (NICM),Valles 2010 VT validation; pace-map 93% not reconstructable,,1,8,2.2,47.1
+derivation_comparison.csv,0.4.1,valles_4step,secondary,45,144,31.2,24.2,39.2,12.5,Fisher exact,0.4361571076519162,8 endocardial VTs (NICM),Valles 2010 VT validation; pace-map 93% not reconstructable,,1,8,2.2,47.1
+derivation_comparison.csv,0.3.0+srsfix,piers_q_I,secondary,42,143,29.4,22.5,37.3,20.0,Fisher exact,1.0,5 endocardial inferior-axis VTs (NICM),"Piers 2014 Heart Rhythm 11:1031, counts from the paper",,1,5,3.6,62.4
+derivation_comparison.csv,0.4.1,piers_q_I,secondary,31,143,21.7,15.7,29.1,20.0,Fisher exact,1.0,5 endocardial inferior-axis VTs (NICM),"Piers 2014 Heart Rhythm 11:1031, counts from the paper",,1,5,3.6,62.4

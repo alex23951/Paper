@@ -1,0 +1,15 @@
+criterion,tier,zheng_fp_k,zheng_n,zheng_fp_pct,zheng_lo,zheng_hi,deriv_fp_pct,test,p,negatives,source,p_holm,deriv_fp_k,deriv_n,deriv_lo,deriv_hi
+berruezo_pdw_ge_34,primary,89,144,61.8,53.7,69.3,5.0,exact binomial vs published specificity,2.6318123133042174e-77,"endocardial VTs, LV, RBBB (Berruezo 2004)","Berruezo 2004 Circulation 109:1842, published specificity; counts not recoverable",1.5790873879825305e-76,,,,
+berruezo_idt_ge_85,primary,12,137,8.8,5.1,14.7,10.0,exact binomial vs published specificity,0.7753106234531462,"endocardial VTs, LV, RBBB (Berruezo 2004)","Berruezo 2004, published specificity; counts not recoverable",0.7753106234531462,,,,
+berruezo_srs_ge_121,primary,12,144,8.3,4.8,14.0,14.8,Fisher exact,0.2864993395180682,27 endocardial VTs (group B),"Berruezo 2004, counts from the paper",0.5729986790361364,4,27,5.9,32.5
+daniels_mdi_ge_055,primary,18,144,12.5,8.1,18.9,1.3,exact binomial vs published specificity,8.654454674610767e-13,"non-epicardial idiopathic VAs (endocardial RVOT and LV, aortic sinus); number analysed not stated (about 80 in Fig 1B); 1 false positive","Daniels 2006 Circulation 113:1659, published specificity",4.3272273373053836e-12,,,,
+valles_mdi_ge_045,primary,62,144,43.1,35.3,51.2,25.0,exact binomial vs published specificity,2.6704887595569535e-06,67 endocardial pace maps (NICM),"Valles 2010 Circ Arrhythm Electrophysiol 3:63, published specificity",1.0681955038227814e-05,,,,
+valles_idt_ge_90,primary,11,137,8.0,4.5,13.8,20.9,Fisher exact,0.012029539800280018,67 endocardial pace maps (NICM),"Valles 2010, counts from the paper",0.03608861940084006,14,67,12.9,32.1
+valles_q_lead_I,secondary,43,144,29.9,23.0,37.8,4.0,exact binomial vs published specificity,1.3499753794028398e-25,67 endocardial pace maps (NICM),"Valles 2010, published specificity",,,,,
+valles_no_inferior_q,secondary,141,144,97.9,94.1,99.3,41.8,Fisher exact,7.791823580063596e-21,67 endocardial pace maps (NICM),"Valles 2010, counts from the paper",,28,67,30.7,53.7
+valles_4step,secondary,52,144,36.1,28.7,44.2,12.5,Fisher exact,0.262441194327507,8 endocardial VTs (NICM),Valles 2010 VT validation; pace-map 93% not reconstructable,,1,8,2.2,47.1
+piers_q_I,secondary,42,143,29.4,22.5,37.3,20.0,Fisher exact,1.0,5 endocardial inferior-axis VTs (NICM),"Piers 2014 Heart Rhythm 11:1031, counts from the paper",,1,5,3.6,62.4
+piers_abs_q_inf,secondary,141,143,98.6,95.0,99.6,,none,nan,,,,,,,
+piers_q_inf,secondary,1,1,100.0,20.7,100.0,,none,nan,,,,,,,
+prisco2024_initial_lt_4_5,secondary,18,144,12.5,8.1,18.9,15.0,exact binomial vs published specificity,0.4833746095495992,18 endocardial VT patients (NICM),"Prisco 2024 JACC Clin Electrophysiol 10:1150, published specificity; counts not recoverable",,,,,
+prisco2024_average_lt_6_0,secondary,0,144,0.0,0.0,2.6,10.0,exact binomial vs published specificity,4.4675131195082465e-07,18 endocardial VT patients (NICM),"Prisco 2024 JACC Clin Electrophysiol 10:1150, published specificity; counts not recoverable",,,,,

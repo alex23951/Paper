@@ -1,0 +1,99 @@
+group,criterion,tier,n,k,pct,lo,hi
+Endocardial,berruezo_pdw_ge_34,primary,144,89,61.8,53.7,69.3
+Endocardial,berruezo_idt_ge_85,primary,137,12,8.8,5.1,14.7
+Endocardial,berruezo_srs_ge_121,primary,144,12,8.3,4.8,14.0
+Endocardial,daniels_mdi_ge_055,primary,144,18,12.5,8.1,18.9
+Endocardial,valles_mdi_ge_045,primary,144,62,43.1,35.3,51.2
+Endocardial,valles_idt_ge_90,primary,137,11,8.0,4.5,13.8
+Endocardial,valles_q_lead_I,secondary,144,32,22.2,16.2,29.7
+Endocardial,valles_no_inferior_q,secondary,144,141,97.9,94.1,99.3
+Endocardial,valles_4step,secondary,144,45,31.2,24.2,39.2
+Endocardial,piers_q_I,secondary,143,31,21.7,15.7,29.1
+Endocardial,piers_abs_q_inf,secondary,143,141,98.6,95.0,99.6
+Endocardial,piers_q_inf,secondary,1,1,100.0,20.7,100.0
+Endocardial,prisco2024_initial_lt_4_5,secondary,144,18,12.5,8.1,18.9
+Endocardial,prisco2024_average_lt_6_0,secondary,144,0,0.0,0.0,2.6
+RVOT endocardium,berruezo_pdw_ge_34,primary,128,74,57.8,49.2,66.0
+RVOT endocardium,berruezo_idt_ge_85,primary,122,4,3.3,1.3,8.1
+RVOT endocardium,berruezo_srs_ge_121,primary,128,4,3.1,1.2,7.8
+RVOT endocardium,daniels_mdi_ge_055,primary,128,12,9.4,5.4,15.7
+RVOT endocardium,valles_mdi_ge_045,primary,128,47,36.7,28.9,45.3
+RVOT endocardium,valles_idt_ge_90,primary,122,3,2.5,0.8,7.0
+RVOT endocardium,valles_q_lead_I,secondary,128,31,24.2,17.6,32.3
+RVOT endocardium,valles_no_inferior_q,secondary,128,125,97.7,93.3,99.2
+RVOT endocardium,valles_4step,secondary,128,39,30.5,23.2,38.9
+RVOT endocardium,piers_q_I,secondary,127,30,23.6,17.1,31.7
+RVOT endocardium,piers_abs_q_inf,secondary,127,125,98.4,94.4,99.6
+RVOT endocardium,piers_q_inf,secondary,1,1,100.0,20.7,100.0
+RVOT endocardium,prisco2024_initial_lt_4_5,secondary,128,18,14.1,9.1,21.1
+RVOT endocardium,prisco2024_average_lt_6_0,secondary,128,0,0.0,0.0,2.9
+AMC,berruezo_pdw_ge_34,primary,16,15,93.8,71.7,98.9
+AMC,berruezo_idt_ge_85,primary,15,8,53.3,30.1,75.2
+AMC,berruezo_srs_ge_121,primary,16,8,50.0,28.0,72.0
+AMC,daniels_mdi_ge_055,primary,16,6,37.5,18.5,61.4
+AMC,valles_mdi_ge_045,primary,16,15,93.8,71.7,98.9
+AMC,valles_idt_ge_90,primary,15,8,53.3,30.1,75.2
+AMC,valles_q_lead_I,secondary,16,1,6.2,1.1,28.3
+AMC,valles_no_inferior_q,secondary,16,16,100.0,80.6,100.0
+AMC,valles_4step,secondary,16,6,37.5,18.5,61.4
+AMC,piers_q_I,secondary,16,1,6.2,1.1,28.3
+AMC,piers_abs_q_inf,secondary,16,16,100.0,80.6,100.0
+AMC,piers_q_inf,secondary,0,0,nan,nan,nan
+AMC,prisco2024_initial_lt_4_5,secondary,16,0,0.0,0.0,19.4
+AMC,prisco2024_average_lt_6_0,secondary,16,0,0.0,0.0,19.4
+Pulmonary cusps,berruezo_pdw_ge_34,primary,120,77,64.2,55.3,72.2
+Pulmonary cusps,berruezo_idt_ge_85,primary,115,2,1.7,0.5,6.1
+Pulmonary cusps,berruezo_srs_ge_121,primary,120,4,3.3,1.3,8.3
+Pulmonary cusps,daniels_mdi_ge_055,primary,120,22,18.3,12.4,26.2
+Pulmonary cusps,valles_mdi_ge_045,primary,120,52,43.3,34.8,52.3
+Pulmonary cusps,valles_idt_ge_90,primary,115,2,1.7,0.5,6.1
+Pulmonary cusps,valles_q_lead_I,secondary,120,31,25.8,18.8,34.3
+Pulmonary cusps,valles_no_inferior_q,secondary,120,118,98.3,94.1,99.5
+Pulmonary cusps,valles_4step,secondary,120,45,37.5,29.4,46.4
+Pulmonary cusps,piers_q_I,secondary,119,31,26.1,19.0,34.6
+Pulmonary cusps,piers_abs_q_inf,secondary,119,117,98.3,94.1,99.5
+Pulmonary cusps,piers_q_inf,secondary,1,0,0.0,0.0,79.3
+Pulmonary cusps,prisco2024_initial_lt_4_5,secondary,120,17,14.2,9.0,21.5
+Pulmonary cusps,prisco2024_average_lt_6_0,secondary,120,0,0.0,0.0,3.1
+Aortic cusps,berruezo_pdw_ge_34,primary,48,40,83.3,70.4,91.3
+Aortic cusps,berruezo_idt_ge_85,primary,47,9,19.1,10.4,32.5
+Aortic cusps,berruezo_srs_ge_121,primary,48,11,22.9,13.3,36.5
+Aortic cusps,daniels_mdi_ge_055,primary,48,25,52.1,38.3,65.5
+Aortic cusps,valles_mdi_ge_045,primary,48,36,75.0,61.2,85.1
+Aortic cusps,valles_idt_ge_90,primary,47,6,12.8,6.0,25.2
+Aortic cusps,valles_q_lead_I,secondary,48,2,4.2,1.2,14.0
+Aortic cusps,valles_no_inferior_q,secondary,48,48,100.0,92.6,100.0
+Aortic cusps,valles_4step,secondary,48,20,41.7,28.8,55.7
+Aortic cusps,piers_q_I,secondary,48,2,4.2,1.2,14.0
+Aortic cusps,piers_abs_q_inf,secondary,48,48,100.0,92.6,100.0
+Aortic cusps,piers_q_inf,secondary,0,0,nan,nan,nan
+Aortic cusps,prisco2024_initial_lt_4_5,secondary,48,2,4.2,1.2,14.0
+Aortic cusps,prisco2024_average_lt_6_0,secondary,48,0,0.0,0.0,7.4
+All non-summit,berruezo_pdw_ge_34,primary,312,206,66.0,60.6,71.1
+All non-summit,berruezo_idt_ge_85,primary,299,23,7.7,5.2,11.3
+All non-summit,berruezo_srs_ge_121,primary,312,27,8.7,6.0,12.3
+All non-summit,daniels_mdi_ge_055,primary,312,65,20.8,16.7,25.7
+All non-summit,valles_mdi_ge_045,primary,312,150,48.1,42.6,53.6
+All non-summit,valles_idt_ge_90,primary,299,19,6.4,4.1,9.7
+All non-summit,valles_q_lead_I,secondary,312,65,20.8,16.7,25.7
+All non-summit,valles_no_inferior_q,secondary,312,307,98.4,96.3,99.3
+All non-summit,valles_4step,secondary,312,110,35.3,30.2,40.7
+All non-summit,piers_q_I,secondary,310,64,20.6,16.5,25.5
+All non-summit,piers_abs_q_inf,secondary,310,306,98.7,96.7,99.5
+All non-summit,piers_q_inf,secondary,2,1,50.0,9.5,90.5
+All non-summit,prisco2024_initial_lt_4_5,secondary,312,37,11.9,8.7,15.9
+All non-summit,prisco2024_average_lt_6_0,secondary,312,0,0.0,0.0,1.2
+LV summit,berruezo_pdw_ge_34,primary,4,4,100.0,51.0,100.0
+LV summit,berruezo_idt_ge_85,primary,4,2,50.0,15.0,85.0
+LV summit,berruezo_srs_ge_121,primary,4,2,50.0,15.0,85.0
+LV summit,daniels_mdi_ge_055,primary,4,1,25.0,4.6,69.9
+LV summit,valles_mdi_ge_045,primary,4,4,100.0,51.0,100.0
+LV summit,valles_idt_ge_90,primary,4,1,25.0,4.6,69.9
+LV summit,valles_q_lead_I,secondary,4,1,25.0,4.6,69.9
+LV summit,valles_no_inferior_q,secondary,4,4,100.0,51.0,100.0
+LV summit,valles_4step,secondary,4,3,75.0,30.1,95.4
+LV summit,piers_q_I,secondary,4,1,25.0,4.6,69.9
+LV summit,piers_abs_q_inf,secondary,4,4,100.0,51.0,100.0
+LV summit,piers_q_inf,secondary,0,0,nan,nan,nan
+LV summit,prisco2024_initial_lt_4_5,secondary,4,0,0.0,0.0,49.0
+LV summit,prisco2024_average_lt_6_0,secondary,4,0,0.0,0.0,49.0

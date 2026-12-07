@@ -1,0 +1,8 @@
+group,n,female,vt,single_beat,onset_at_window_end,n_pvc_beats_median,qrs_median,qrs_q1,qrs_q3
+Endocardial,144,100,1,8,33,4.5,145.75,132.5,161.75
+RVOT endocardium,128,92,1,8,27,4.0,146.5,132.875,165.0
+AMC,16,8,0,0,6,5.0,139.0,129.0,149.875
+Pulmonary cusps,120,95,1,7,38,4.0,147.5,132.25,163.0
+Aortic cusps,48,26,2,1,15,4.0,140.75,130.0,148.625
+All non-summit,312,221,4,16,86,4.0,145.75,131.5,158.25
+LV summit,4,1,0,1,3,3.0,148.5,145.5,150.875

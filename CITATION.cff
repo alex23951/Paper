@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or its outputs, please cite the article and this archive."
+title: "Code, plan and outputs for: Electrocardiographic criteria for an epicardial origin in outflow-tract ventricular arrhythmias eliminated without epicardial ablation"
+type: software
+authors:
+  - family-names: Roungos
+    given-names: Alex
+    affiliation: "Herz-Neuro-Zentrum Bodensee (HZNB), Münsterlingen, Switzerland"
+version: "1.0.0"
+repository-code: "https://github.com/alex23951/Paper"
+license: MIT
+keywords:
+  - electrocardiography
+  - premature ventricular contraction
+  - outflow tract
+  - epicardial origin
+  - catheter ablation
+references:
+  - type: dataset
+    title: "A 12-lead ECG database to identify origins of idiopathic ventricular arrhythmia containing 334 patients"
+    authors:
+      - family-names: Zheng
+        given-names: J
+    doi: "10.1038/s41597-020-0440-8"
+    year: 2020

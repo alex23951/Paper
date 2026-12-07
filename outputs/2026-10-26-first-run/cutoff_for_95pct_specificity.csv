@@ -1,0 +1,7 @@
+criterion,measure,published_cutoff,n,p95,lo,hi
+berruezo_pdw_ge_34,pseudo_delta_ms,34,144,75.425,68.5,93.342
+berruezo_idt_ge_85,idt_v2_ms,85,137,97.5,77.7,108.1
+berruezo_srs_ge_121,srs_ms,121,144,127.425,115.0,130.925
+daniels_mdi_ge_055,mdi_daniels,0.55,144,0.615,0.578,0.688
+valles_mdi_ge_045,mdi_valles,0.45,144,0.624,0.591,0.699
+valles_idt_ge_90,idt_v2_ms,90,137,97.5,77.292,107.0

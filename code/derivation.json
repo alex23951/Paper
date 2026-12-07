@@ -1,0 +1,67 @@
+{
+ "berruezo_pdw_ge_34": {
+  "spec": 0.95,
+  "negatives": "endocardial VTs, LV, RBBB (Berruezo 2004)",
+  "source": "Berruezo 2004 Circulation 109:1842, published specificity; counts not recoverable"
+ },
+ "berruezo_idt_ge_85": {
+  "spec": 0.9,
+  "negatives": "endocardial VTs, LV, RBBB (Berruezo 2004)",
+  "source": "Berruezo 2004, published specificity; counts not recoverable"
+ },
+ "berruezo_srs_ge_121": {
+  "fp": 4,
+  "n": 27,
+  "negatives": "27 endocardial VTs (group B)",
+  "source": "Berruezo 2004, counts from the paper"
+ },
+ "daniels_mdi_ge_055": {
+  "spec": 0.987,
+  "negatives": "non-epicardial idiopathic VAs (endocardial RVOT and LV, aortic sinus); number analysed not stated (about 80 in Fig 1B); 1 false positive",
+  "source": "Daniels 2006 Circulation 113:1659, published specificity"
+ },
+ "valles_mdi_ge_045": {
+  "spec": 0.75,
+  "negatives": "67 endocardial pace maps (NICM)",
+  "source": "Valles 2010 Circ Arrhythm Electrophysiol 3:63, published specificity"
+ },
+ "valles_idt_ge_90": {
+  "fp": 14,
+  "n": 67,
+  "negatives": "67 endocardial pace maps (NICM)",
+  "source": "Valles 2010, counts from the paper"
+ },
+ "valles_q_lead_I": {
+  "spec": 0.96,
+  "negatives": "67 endocardial pace maps (NICM)",
+  "source": "Valles 2010, published specificity"
+ },
+ "valles_no_inferior_q": {
+  "fp": 28,
+  "n": 67,
+  "negatives": "67 endocardial pace maps (NICM)",
+  "source": "Valles 2010, counts from the paper"
+ },
+ "valles_4step": {
+  "fp": 1,
+  "n": 8,
+  "negatives": "8 endocardial VTs (NICM)",
+  "source": "Valles 2010 VT validation; pace-map 93% not reconstructable"
+ },
+ "piers_q_I": {
+  "fp": 1,
+  "n": 5,
+  "negatives": "5 endocardial inferior-axis VTs (NICM)",
+  "source": "Piers 2014 Heart Rhythm 11:1031, counts from the paper"
+ },
+ "prisco2024_initial_lt_4_5": {
+  "spec": 0.85,
+  "negatives": "18 endocardial VT patients (NICM)",
+  "source": "Prisco 2024 JACC Clin Electrophysiol 10:1150, published specificity; counts not recoverable"
+ },
+ "prisco2024_average_lt_6_0": {
+  "spec": 0.9,
+  "negatives": "18 endocardial VT patients (NICM)",
+  "source": "Prisco 2024 JACC Clin Electrophysiol 10:1150, published specificity; counts not recoverable"
+ }
+}

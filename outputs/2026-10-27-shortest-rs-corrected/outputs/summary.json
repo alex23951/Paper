@@ -1,0 +1,156 @@
+{
+ "n_qc_pass": 316,
+ "qc_fail": {
+  "1015313": "origin not labelled",
+  "1035943": "template QRS < 100 ms (beat picking or fiducial failure)",
+  "767156": "no PVC group distinct from the narrowest beats",
+  "793530": "no PVC group distinct from the narrowest beats",
+  "829049": "no PVC group distinct from the narrowest beats",
+  "834075": "template QRS < 100 ms (beat picking or fiducial failure)",
+  "837563": "template QRS < 100 ms (beat picking or fiducial failure)",
+  "874164": "no PVC group distinct from the narrowest beats",
+  "879425": "no PVC group distinct from the narrowest beats",
+  "887779": "no PVC group distinct from the narrowest beats",
+  "891363": "no PVC group distinct from the narrowest beats",
+  "905245": "no PVC group distinct from the narrowest beats",
+  "948109": "no PVC group distinct from the narrowest beats",
+  "949589": "no PVC group distinct from the narrowest beats",
+  "951465": "no PVC group distinct from the narrowest beats",
+  "962668": "no PVC group distinct from the narrowest beats",
+  "966571": "no PVC group distinct from the narrowest beats",
+  "970087": "template QRS < 100 ms (beat picking or fiducial failure)"
+ },
+ "sublocations_qc_pass": {
+  "AMC | AMC": 16,
+  "Aortic cusps | LCC": 35,
+  "Aortic cusps | LCC-RCC Ommisure": 6,
+  "Aortic cusps | RCC": 7,
+  "LV summit | Summit": 4,
+  "Pulmonary cusps | AC": 27,
+  "Pulmonary cusps | LC": 70,
+  "Pulmonary cusps | RC": 23,
+  "RVOT endocardium | AnteriorSeptal": 28,
+  "RVOT endocardium | FreeWall": 26,
+  "RVOT endocardium | Other (blank)": 37,
+  "RVOT endocardium | PosteriorSeptal": 31,
+  "RVOT endocardium | RVOTOther": 6
+ },
+ "labels_all": {
+  "Left | AMC": [
+   18,
+   16
+  ],
+  "Left | LCC": [
+   39,
+   35
+  ],
+  "Left | LCC-RCC Ommisure": [
+   7,
+   6
+  ],
+  "Left | RCC": [
+   7,
+   7
+  ],
+  "Left | Summit": [
+   5,
+   4
+  ],
+  "Left | blank": [
+   1,
+   0
+  ],
+  "Right | AC": [
+   29,
+   27
+  ],
+  "Right | AnteriorSeptal": [
+   28,
+   28
+  ],
+  "Right | FreeWall": [
+   28,
+   26
+  ],
+  "Right | LC": [
+   71,
+   70
+  ],
+  "Right | PosteriorSeptal": [
+   32,
+   31
+  ],
+  "Right | RC": [
+   24,
+   23
+  ],
+  "Right | RVOTOther": [
+   6,
+   6
+  ],
+  "Right | blank": [
+   39,
+   37
+  ]
+ },
+ "kruskal_wallis": {
+  "qrs_duration_any_lead_ms": {
+   "H": 8.976827323223036,
+   "p": 0.02960057171783846,
+   "df": 3
+  },
+  "qrs_duration_ms": {
+   "H": 13.144878621131646,
+   "p": 0.004333545571674515,
+   "df": 3
+  },
+  "pseudo_delta_ms": {
+   "H": 36.99108526251455,
+   "p": 4.6214066711182297e-08,
+   "df": 3
+  },
+  "idt_v2_ms": {
+   "H": 79.08432132551835,
+   "p": 4.8242972545392514e-17,
+   "df": 3
+  },
+  "srs_ms": {
+   "H": 68.84351711655242,
+   "p": 7.548630775512726e-15,
+   "df": 3
+  },
+  "mdi_daniels": {
+   "H": 40.84216012642907,
+   "p": 7.063174363724074e-09,
+   "df": 3
+  },
+  "mdi_valles": {
+   "H": 43.398061742834095,
+   "p": 2.0257605692004597e-09,
+   "df": 3
+  }
+ },
+ "rapid_onset": {
+  "found": 316,
+  "shift_ms_median_endo": 3.5,
+  "mdi_median_endo": 0.39796849633627307
+ },
+ "pseudo_delta_median_endo_by_fast_frac": {
+  "default": 41.5,
+  "fast20": 27.75,
+  "fast40": 52.75
+ },
+ "settings_main": {
+  "baseline_ms": 40.0,
+  "smooth_ms": 2.0,
+  "onset_mv": 0.02,
+  "offset_frac": 0.1,
+  "offset_smooth_ms": 6.0,
+  "noise_sd": 5.0,
+  "gap_ms": 10.0,
+  "wave_mv": 0.05,
+  "fast_frac": 0.3,
+  "r_peak": "first",
+  "prisco_reference": "baseline"
+ }
+}

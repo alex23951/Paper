@@ -1,0 +1,531 @@
+{
+ "package": "vendor_srsfix",
+ "n_qc_pass": 316,
+ "n_main_group": 144,
+ "E3": {
+  "onset50_not_found": 0,
+  "onset50_minus_detected_ms_main_group": {
+   "n": 144,
+   "median": 0.0,
+   "q1": -5.0,
+   "q3": 3.5,
+   "mean": -1.19,
+   "sd": 7.73
+  },
+  "onset50_minus_detected_ms_all_non_summit": {
+   "n": 312,
+   "median": 0.0,
+   "q1": -3.5,
+   "q3": 3.5,
+   "mean": -0.8,
+   "sd": 7.22
+  },
+  "onset50_before_detected": 133
+ },
+ "E5": {
+  "rbbb_like_by_group": {
+   "No epicardial access (RVOT endocardium + AMC)": {
+    "rbbb_like": 15,
+    "n": 144
+   },
+   "RVOT endocardium": {
+    "rbbb_like": 2,
+    "n": 128
+   },
+   "AMC": {
+    "rbbb_like": 13,
+    "n": 16
+   },
+   "Pulmonary cusps": {
+    "rbbb_like": 2,
+    "n": 120
+   },
+   "Aortic cusps": {
+    "rbbb_like": 19,
+    "n": 48
+   },
+   "All non-summit": {
+    "rbbb_like": 36,
+    "n": 312
+   }
+  }
+ },
+ "E6": {
+  "all read records": {
+   "n": 40,
+   "onset_auto_minus_reader_ms": {
+    "n": 40,
+    "median": -0.5,
+    "q1": -7.12,
+    "q3": 5.62,
+    "mean": 0.19,
+    "sd": 14.28
+   },
+   "end_any_auto_minus_reader_ms": {
+    "n": 40,
+    "median": 2.0,
+    "q1": -3.12,
+    "q3": 7.12,
+    "mean": 1.74,
+    "sd": 8.59
+   },
+   "end_precordial_auto_minus_reader_ms": {
+    "n": 40,
+    "median": 1.25,
+    "q1": -4.0,
+    "q3": 6.0,
+    "mean": 0.86,
+    "sd": 8.75
+   },
+   "qrs_duration_any_lead_ms_auto_minus_reader": {
+    "n": 40,
+    "median": 2.75,
+    "q1": -5.62,
+    "q3": 13.62,
+    "mean": 1.55,
+    "sd": 16.29
+   },
+   "pseudo_delta_ms_auto_minus_reader": {
+    "n": 40,
+    "median": 0.0,
+    "q1": -6.38,
+    "q3": 5.88,
+    "mean": -1.9,
+    "sd": 15.43
+   },
+   "idt_v2_ms_auto_minus_reader": {
+    "n": 38,
+    "median": 1.0,
+    "q1": -4.5,
+    "q3": 7.88,
+    "mean": 3.17,
+    "sd": 13.96
+   },
+   "srs_ms_auto_minus_reader": {
+    "n": 40,
+    "median": 1.0,
+    "q1": -4.75,
+    "q3": 7.62,
+    "mean": 2.3,
+    "sd": 12.18
+   },
+   "mdi_daniels_auto_minus_reader": {
+    "n": 40,
+    "median": -0.0,
+    "q1": -0.05,
+    "q3": 0.04,
+    "mean": -0.01,
+    "sd": 0.06
+   },
+   "mdi_valles_auto_minus_reader": {
+    "n": 40,
+    "median": -0.0,
+    "q1": -0.05,
+    "q3": 0.04,
+    "mean": -0.0,
+    "sd": 0.06
+   },
+   "calls": {
+    "berruezo_pdw_ge_34": {
+     "auto_positive": 25,
+     "reader_marks_positive": 25,
+     "n": 40,
+     "changed": 8,
+     "positive_to_negative": 4,
+     "negative_to_positive": 4
+    },
+    "berruezo_idt_ge_85": {
+     "auto_positive": 6,
+     "reader_marks_positive": 3,
+     "n": 38,
+     "changed": 3,
+     "positive_to_negative": 3,
+     "negative_to_positive": 0
+    },
+    "berruezo_srs_ge_121": {
+     "auto_positive": 6,
+     "reader_marks_positive": 3,
+     "n": 40,
+     "changed": 3,
+     "positive_to_negative": 3,
+     "negative_to_positive": 0
+    },
+    "daniels_mdi_ge_055": {
+     "auto_positive": 13,
+     "reader_marks_positive": 10,
+     "n": 40,
+     "changed": 7,
+     "positive_to_negative": 5,
+     "negative_to_positive": 2
+    },
+    "valles_mdi_ge_045": {
+     "auto_positive": 22,
+     "reader_marks_positive": 23,
+     "n": 40,
+     "changed": 3,
+     "positive_to_negative": 1,
+     "negative_to_positive": 2
+    },
+    "valles_idt_ge_90": {
+     "auto_positive": 4,
+     "reader_marks_positive": 3,
+     "n": 38,
+     "changed": 1,
+     "positive_to_negative": 1,
+     "negative_to_positive": 0
+    }
+   },
+   "pdw_fast20_ge34": {
+    "auto_marks": 17,
+    "reader_marks": 15,
+    "n": 40
+   },
+   "pdw_fast40_ge34": {
+    "auto_marks": 33,
+    "reader_marks": 31,
+    "n": 40
+   },
+   "pdw_abs_ge34": {
+    "auto_marks": 0,
+    "reader_marks": 1,
+    "n": 40
+   }
+  },
+  "read records in the main group": {
+   "n": 14,
+   "onset_auto_minus_reader_ms": {
+    "n": 14,
+    "median": -3.25,
+    "q1": -12.12,
+    "q3": 7.5,
+    "mean": -2.57,
+    "sd": 14.08
+   },
+   "end_any_auto_minus_reader_ms": {
+    "n": 14,
+    "median": 1.75,
+    "q1": -1.0,
+    "q3": 5.0,
+    "mean": 3.18,
+    "sd": 7.3
+   },
+   "end_precordial_auto_minus_reader_ms": {
+    "n": 14,
+    "median": 1.75,
+    "q1": -1.12,
+    "q3": 5.0,
+    "mean": 2.57,
+    "sd": 7.48
+   },
+   "qrs_duration_any_lead_ms_auto_minus_reader": {
+    "n": 14,
+    "median": 11.75,
+    "q1": -5.5,
+    "q3": 15.88,
+    "mean": 5.75,
+    "sd": 15.19
+   },
+   "pseudo_delta_ms_auto_minus_reader": {
+    "n": 14,
+    "median": 2.25,
+    "q1": -10.75,
+    "q3": 10.0,
+    "mean": -2.32,
+    "sd": 17.69
+   },
+   "idt_v2_ms_auto_minus_reader": {
+    "n": 12,
+    "median": 5.0,
+    "q1": -6.25,
+    "q3": 13.0,
+    "mean": 3.42,
+    "sd": 14.91
+   },
+   "srs_ms_auto_minus_reader": {
+    "n": 14,
+    "median": 3.25,
+    "q1": -7.5,
+    "q3": 12.12,
+    "mean": 2.57,
+    "sd": 14.08
+   },
+   "mdi_daniels_auto_minus_reader": {
+    "n": 14,
+    "median": -0.02,
+    "q1": -0.05,
+    "q3": 0.04,
+    "mean": -0.0,
+    "sd": 0.06
+   },
+   "mdi_valles_auto_minus_reader": {
+    "n": 14,
+    "median": -0.02,
+    "q1": -0.05,
+    "q3": 0.05,
+    "mean": -0.0,
+    "sd": 0.06
+   },
+   "calls": {
+    "berruezo_pdw_ge_34": {
+     "auto_positive": 9,
+     "reader_marks_positive": 9,
+     "n": 14,
+     "changed": 6,
+     "positive_to_negative": 3,
+     "negative_to_positive": 3
+    },
+    "berruezo_idt_ge_85": {
+     "auto_positive": 2,
+     "reader_marks_positive": 1,
+     "n": 12,
+     "changed": 1,
+     "positive_to_negative": 1,
+     "negative_to_positive": 0
+    },
+    "berruezo_srs_ge_121": {
+     "auto_positive": 3,
+     "reader_marks_positive": 2,
+     "n": 14,
+     "changed": 1,
+     "positive_to_negative": 1,
+     "negative_to_positive": 0
+    },
+    "daniels_mdi_ge_055": {
+     "auto_positive": 4,
+     "reader_marks_positive": 3,
+     "n": 14,
+     "changed": 1,
+     "positive_to_negative": 1,
+     "negative_to_positive": 0
+    },
+    "valles_mdi_ge_045": {
+     "auto_positive": 8,
+     "reader_marks_positive": 8,
+     "n": 14,
+     "changed": 2,
+     "positive_to_negative": 1,
+     "negative_to_positive": 1
+    },
+    "valles_idt_ge_90": {
+     "auto_positive": 2,
+     "reader_marks_positive": 1,
+     "n": 12,
+     "changed": 1,
+     "positive_to_negative": 1,
+     "negative_to_positive": 0
+    }
+   },
+   "pdw_fast20_ge34": {
+    "auto_marks": 6,
+    "reader_marks": 6,
+    "n": 14
+   },
+   "pdw_fast40_ge34": {
+    "auto_marks": 12,
+    "reader_marks": 11,
+    "n": 14
+   },
+   "pdw_abs_ge34": {
+    "auto_marks": 0,
+    "reader_marks": 0,
+    "n": 14
+   }
+  }
+ },
+ "E7": {
+  "qc_pass_records": 316,
+  "with_separate_narrow_group": 316,
+  "errors_or_no_group": 0,
+  "kept_qrs_under_120": 314,
+  "dropped_qrs_120_or_more": 2,
+  "qrs_any_ms": {
+   "n": 314,
+   "median": 83.0,
+   "q1": 74.5,
+   "q3": 89.38,
+   "mean": 82.77,
+   "sd": 10.8
+  },
+  "n_beats_median": 9.0,
+  "onset_at_window_end": 45,
+  "pseudo_delta": {
+   "main rule (30 %)": {
+    "n": 314,
+    "median": 16.75,
+    "q1": 10.0,
+    "q3": 22.0,
+    "mean": 16.57,
+    "sd": 8.39,
+    "undefined": 0,
+    "ge34": {
+     "k": 5,
+     "n": 314,
+     "pct": 1.6,
+     "lo": 0.7,
+     "hi": 3.7
+    }
+   },
+   "20 %": {
+    "n": 314,
+    "median": 11.75,
+    "q1": 5.0,
+    "q3": 17.5,
+    "mean": 11.75,
+    "sd": 8.13,
+    "undefined": 0,
+    "ge34": {
+     "k": 3,
+     "n": 314,
+     "pct": 1.0,
+     "lo": 0.3,
+     "hi": 2.8
+    }
+   },
+   "40 %": {
+    "n": 314,
+    "median": 21.0,
+    "q1": 16.0,
+    "q3": 26.5,
+    "mean": 21.24,
+    "sd": 8.78,
+    "undefined": 0,
+    "ge34": {
+     "k": 28,
+     "n": 314,
+     "pct": 8.9,
+     "lo": 6.2,
+     "hi": 12.6
+    }
+   },
+   "absolute slope (E4), detected onset": {
+    "n": 314,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 5.0,
+    "mean": 2.81,
+    "sd": 4.16,
+    "undefined": 0,
+    "ge34": {
+     "k": 0,
+     "n": 314,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 1.2
+    }
+   },
+   "absolute slope (E4), 50 uV onset": {
+    "n": 314,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 2.0,
+    "mean": 1.93,
+    "sd": 3.62,
+    "undefined": 0,
+    "ge34": {
+     "k": 0,
+     "n": 314,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 1.2
+    }
+   }
+  },
+  "criteria": {
+   "berruezo_pdw_ge_34": {
+    "k": 5,
+    "n": 314,
+    "pct": 1.6,
+    "lo": 0.7,
+    "hi": 3.7
+   },
+   "berruezo_idt_ge_85": {
+    "k": 1,
+    "n": 314,
+    "pct": 0.3,
+    "lo": 0.1,
+    "hi": 1.8
+   },
+   "berruezo_srs_ge_121": {
+    "k": 0,
+    "n": 314,
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 1.2
+   },
+   "daniels_mdi_ge_055": {
+    "k": 14,
+    "n": 314,
+    "pct": 4.5,
+    "lo": 2.7,
+    "hi": 7.3
+   },
+   "valles_mdi_ge_045": {
+    "k": 106,
+    "n": 314,
+    "pct": 33.8,
+    "lo": 28.8,
+    "hi": 39.2
+   },
+   "valles_idt_ge_90": {
+    "k": 1,
+    "n": 314,
+    "pct": 0.3,
+    "lo": 0.1,
+    "hi": 1.8
+   }
+  },
+  "idt_v2_ms": {
+   "n": 314,
+   "median": 22.0,
+   "q1": 16.5,
+   "q3": 29.38,
+   "mean": 23.87,
+   "sd": 11.38
+  },
+  "srs_ms": {
+   "n": 314,
+   "median": 46.0,
+   "q1": 40.5,
+   "q3": 53.0,
+   "mean": 46.88,
+   "sd": 9.71
+  },
+  "mdi_daniels": {
+   "n": 314,
+   "median": 0.41,
+   "q1": 0.36,
+   "q3": 0.47,
+   "mean": 0.41,
+   "sd": 0.08
+  },
+  "mdi_valles": {
+   "n": 314,
+   "median": 0.41,
+   "q1": 0.36,
+   "q3": 0.47,
+   "mean": 0.41,
+   "sd": 0.08
+  }
+ },
+ "E8": {
+  "dropped_qrs_above_200": [
+   "1024809",
+   "707139",
+   "762585",
+   "766507",
+   "923938",
+   "931371",
+   "966801"
+  ],
+  "dropped_in_main_group": 4
+ },
+ "S4_rapid_onset_mdi_ge_055_main_group": {
+  "k": 13,
+  "n": 144
+ },
+ "rapid_onset_constants": {
+  "S_mV_per_ms": 0.008,
+  "smooth_ms": 4.0,
+  "sustain_ms": 5.0
+ }
+}

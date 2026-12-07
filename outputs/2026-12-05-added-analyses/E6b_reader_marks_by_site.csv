@@ -1,0 +1,6 @@
+site,n,onset_auto_minus_reader_median,onset_q1,onset_q3,onset_mean,onset_sd,end_any_auto_minus_reader_median,end_q1,end_q3,end_mean,end_sd,qrs_any_auto_mean,qrs_any_reader_mean,berruezo_pdw_ge_34_auto_k,berruezo_pdw_ge_34_reader_k,berruezo_pdw_ge_34_n,berruezo_idt_ge_85_auto_k,berruezo_idt_ge_85_reader_k,berruezo_idt_ge_85_n,berruezo_srs_ge_121_auto_k,berruezo_srs_ge_121_reader_k,berruezo_srs_ge_121_n,daniels_mdi_ge_055_auto_k,daniels_mdi_ge_055_reader_k,daniels_mdi_ge_055_n,valles_mdi_ge_045_auto_k,valles_mdi_ge_045_reader_k,valles_mdi_ge_045_n,valles_idt_ge_90_auto_k,valles_idt_ge_90_reader_k,valles_idt_ge_90_n
+Aortic root (aortic cusps + AMC),19,-1.0,-4.75,4.0,1.03,17.4,-3.5,-7.75,4.0,-2.5,8.62,144.4,147.9,16,15,19,5,3,18,5,3,19,10,7,19,14,15,19,4,3,18
+Aortic cusps,16,0.75,-4.38,7.5,3.0,17.81,-1.75,-7.38,4.0,-2.47,9.06,142.3,147.8,13,13,16,3,2,16,2,1,16,7,5,16,11,12,16,2,2,16
+AMC,3,-3.5,-13.5,-2.5,-9.5,12.17,-3.5,-6.5,0.75,-2.67,7.29,155.5,148.7,3,2,3,2,1,2,3,2,3,3,2,3,3,3,3,2,1,2
+RVOT endocardium + pulmonary cusps,20,0.0,-7.25,6.0,0.1,10.99,3.75,1.0,8.62,5.42,6.82,146.1,140.8,8,9,20,0,0,19,0,0,20,2,2,20,7,7,20,0,0,19
+All read records,40,-0.5,-7.12,5.62,0.19,14.28,2.0,-3.12,7.12,1.74,8.59,145.2,143.6,25,25,40,6,3,38,6,3,40,13,10,40,22,23,40,4,3,38

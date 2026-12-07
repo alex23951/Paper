@@ -1,0 +1,5 @@
+id,qc_pass,group,sublocation,srs_ms_0.3.0,srs_lead_0.3.0,srs_ms_fixed,srs_lead_fixed,call_0.3.0,call_fixed
+1025769,True,Pulmonary cusps,AC,58.5,V3,87.5,V1,False,False
+893994,True,RVOT endocardium,AnteriorSeptal,46.0,V1,75.5,V2,False,False
+953509,True,RVOT endocardium,,112.0,V4,122.0,V2,False,True
+959754,True,RVOT endocardium,,16.5,V2,97.5,V2,False,False

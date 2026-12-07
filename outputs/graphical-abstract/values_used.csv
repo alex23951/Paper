@@ -1,0 +1,27 @@
+panel,row,series,k,n,pct,lo,hi,source
+Pseudo-delta >= 34 ms,20%,primary set,50,144,34.7,27.4,42.8,E4_pseudo_delta_by_rule.csv
+Pseudo-delta >= 34 ms,20%,normally conducted beats,3,314,1.0,0.3,2.8,summary_added.json (E7)
+Pseudo-delta >= 34 ms,30% (main rule),primary set,89,144,61.8,53.7,69.3,E4_pseudo_delta_by_rule.csv
+Pseudo-delta >= 34 ms,30% (main rule),normally conducted beats,5,314,1.6,0.7,3.7,summary_added.json (E7)
+Pseudo-delta >= 34 ms,40%,primary set,117,144,81.2,74.1,86.8,E4_pseudo_delta_by_rule.csv
+Pseudo-delta >= 34 ms,40%,normally conducted beats,28,314,8.9,6.2,12.6,summary_added.json (E7)
+Pseudo-delta >= 34 ms,8 mV/s,primary set,0,144,0.0,0.0,2.6,E4b_absolute_slope_levels.csv
+Pseudo-delta >= 34 ms,8 mV/s,normally conducted beats,0,314,0.0,0.0,1.2,E4b_absolute_slope_levels.csv
+Pseudo-delta >= 34 ms,16 mV/s,primary set,16,144,11.1,7.0,17.3,E4b_absolute_slope_levels.csv
+Pseudo-delta >= 34 ms,16 mV/s,normally conducted beats,1,314,0.3,0.1,1.8,E4b_absolute_slope_levels.csv
+Pseudo-delta >= 34 ms,24 mV/s,primary set,40,144,27.8,21.1,35.6,E4b_absolute_slope_levels.csv
+Pseudo-delta >= 34 ms,24 mV/s,normally conducted beats,1,314,0.3,0.1,1.8,E4b_absolute_slope_levels.csv
+Pseudo-delta >= 34 ms,32 mV/s,primary set,66,144,45.8,37.9,54.0,E4b_absolute_slope_levels.csv
+Pseudo-delta >= 34 ms,32 mV/s,normally conducted beats,1,314,0.3,0.1,1.8,E4b_absolute_slope_levels.csv
+Daniels MDI >= 0.55,All 144,arrhythmias,18,144,12.5,8.1,18.9,rates_by_group.csv
+Daniels MDI >= 0.55,RVOT endocardium,arrhythmias,12,128,9.4,5.4,15.7,rates_by_group.csv
+Daniels MDI >= 0.55,Aortomitral continuity,arrhythmias,6,16,37.5,18.5,61.4,rates_by_group.csv
+Daniels MDI >= 0.55,Pulmonary cusps,arrhythmias,22,120,18.3,12.4,26.2,rates_by_group.csv
+Daniels MDI >= 0.55,Aortic cusps,arrhythmias,25,48,52.1,38.3,65.5,rates_by_group.csv
+Daniels MDI >= 0.55,Normally conducted beats,normally conducted beats,14,314,4.5,2.7,7.3,summary_added.json (E7)
+Intrinsicoid deflection time ≥ 85 ms,LBBB pattern,primary set,4,122,3.3,1.3,8.1,E5_v1_pattern.csv
+Intrinsicoid deflection time ≥ 85 ms,RBBB pattern,primary set,8,15,53.3,30.1,75.2,E5_v1_pattern.csv
+Intrinsicoid deflection time ≥ 85 ms,Normally conducted beats,normally conducted beats,1,314,0.3,0.1,1.8,summary_added.json (E7)
+Shortest RS ≥ 121 ms,LBBB pattern,primary set,5,129,3.9,1.7,8.8,E5_v1_pattern.csv
+Shortest RS ≥ 121 ms,RBBB pattern,primary set,7,15,46.7,24.8,69.9,E5_v1_pattern.csv
+Shortest RS ≥ 121 ms,Normally conducted beats,normally conducted beats,0,314,0.0,0.0,1.2,summary_added.json (E7)

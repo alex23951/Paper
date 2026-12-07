@@ -1,0 +1,593 @@
+mv_per_unit,record,criterion,value_0.3.0+srsfix,value_0.4.1
+1e-4 (main),1003838,piers_q_I,True,False
+1e-4 (main),1003838,valles_4step,True,False
+1e-4 (main),1003838,valles_q_lead_I,True,False
+1e-4 (main),1011746,piers_q_I,True,False
+1e-4 (main),1011746,valles_q_lead_I,True,False
+1e-4 (main),1018951,piers_q_I,True,False
+1e-4 (main),1018951,valles_4step,True,False
+1e-4 (main),1018951,valles_q_lead_I,True,False
+1e-4 (main),1024809,piers_q_I,True,False
+1e-4 (main),1024809,valles_4step,True,False
+1e-4 (main),1024809,valles_q_lead_I,True,False
+1e-4 (main),1024883,piers_q_I,True,False
+1e-4 (main),1024883,valles_4step,True,False
+1e-4 (main),1024883,valles_q_lead_I,True,False
+1e-4 (main),1029683,piers_q_I,True,False
+1e-4 (main),1029683,valles_q_lead_I,True,False
+1e-4 (main),1035943,jauregui2012_avl_avr_lt_1_45,False,
+1e-4 (main),1035943,santangeli2015_avl_avr_gt_1_85,True,
+1e-4 (main),1035943,yamada2010_avl_avr_gt_1_1,True,
+1e-4 (main),1035943,yamada2010_avl_avr_gt_1_75,True,
+1e-4 (main),1067551,piers_q_I,True,False
+1e-4 (main),1067551,valles_q_lead_I,True,False
+1e-4 (main),1076905,piers_q_I,True,False
+1e-4 (main),1076905,valles_q_lead_I,True,False
+1e-4 (main),707971,santangeli2015_2_of_3,False,True
+1e-4 (main),707971,santangeli2015_avl_avr_gt_1_85,False,True
+1e-4 (main),707971,yamada2010_avl_avr_gt_1_75,False,True
+1e-4 (main),740908,piers_q_I,True,False
+1e-4 (main),740908,valles_q_lead_I,True,False
+1e-4 (main),745648,piers_q_I,True,False
+1e-4 (main),745648,valles_4step,True,False
+1e-4 (main),745648,valles_q_lead_I,True,False
+1e-4 (main),766688,jauregui2012_avl_avr_lt_1_45,False,True
+1e-4 (main),766688,santangeli2015_2_of_3,True,False
+1e-4 (main),766688,santangeli2015_avl_avr_gt_1_85,True,False
+1e-4 (main),766688,yamada2010_avl_avr_gt_1_1,True,False
+1e-4 (main),766688,yamada2010_avl_avr_gt_1_75,True,False
+1e-4 (main),778335,santangeli2015_2_of_3,False,True
+1e-4 (main),778335,santangeli2015_no_q_v1,False,True
+1e-4 (main),787045,santangeli2015_no_q_v1,False,True
+1e-4 (main),791097,piers_q_I,True,False
+1e-4 (main),791097,valles_q_lead_I,True,False
+1e-4 (main),792403,santangeli2015_no_q_v1,False,True
+1e-4 (main),809339,piers_q_I,True,False
+1e-4 (main),809339,valles_q_lead_I,True,False
+1e-4 (main),812967,santangeli2015_no_q_v1,False,True
+1e-4 (main),829049,valles_4step,True,False
+1e-4 (main),829049,valles_q_lead_I,True,False
+1e-4 (main),835287,piers_q_I,True,False
+1e-4 (main),835287,valles_4step,True,False
+1e-4 (main),835287,valles_q_lead_I,True,False
+1e-4 (main),840221,santangeli2015_2_of_3,False,True
+1e-4 (main),840221,santangeli2015_no_q_v1,False,True
+1e-4 (main),848545,piers_q_I,True,False
+1e-4 (main),848545,valles_4step,True,False
+1e-4 (main),848545,valles_q_lead_I,True,False
+1e-4 (main),848620,jauregui2012_avl_avr_lt_1_45,False,
+1e-4 (main),848620,santangeli2015_2_of_3,True,
+1e-4 (main),848620,santangeli2015_avl_avr_gt_1_85,True,
+1e-4 (main),848620,yamada2010_avl_avr_gt_1_1,True,
+1e-4 (main),848620,yamada2010_avl_avr_gt_1_75,True,
+1e-4 (main),848620,yamada2010_iii_ii_gt_1_25_and_avl_avr_gt_1_75,True,
+1e-4 (main),855840,piers_q_I,True,False
+1e-4 (main),855840,valles_4step,True,False
+1e-4 (main),855840,valles_q_lead_I,True,False
+1e-4 (main),858661,santangeli2015_2_of_3,False,True
+1e-4 (main),858661,santangeli2015_no_q_v1,False,True
+1e-4 (main),861359,santangeli2015_no_q_v1,True,False
+1e-4 (main),861583,piers_q_I,True,False
+1e-4 (main),861583,valles_q_lead_I,True,False
+1e-4 (main),861759,piers_q_I,True,False
+1e-4 (main),861759,valles_4step,True,False
+1e-4 (main),861759,valles_q_lead_I,True,False
+1e-4 (main),864704,yamada2010_avl_avr_gt_1_1,False,True
+1e-4 (main),866996,jauregui2012_avl_avr_lt_1_45,False,True
+1e-4 (main),866996,yamada2010_avl_avr_gt_1_1,True,False
+1e-4 (main),875326,jauregui2012_avl_avr_lt_1_45,True,False
+1e-4 (main),875326,santangeli2015_2_of_3,False,True
+1e-4 (main),875326,santangeli2015_avl_avr_gt_1_85,False,True
+1e-4 (main),875326,yamada2010_avl_avr_gt_1_75,False,True
+1e-4 (main),877489,yamada2010_avl_avr_gt_1_1,True,False
+1e-4 (main),886784,piers_q_I,False,True
+1e-4 (main),886784,valles_q_lead_I,False,True
+1e-4 (main),887948,santangeli2015_2_of_3,False,True
+1e-4 (main),887948,santangeli2015_no_q_v1,False,True
+1e-4 (main),888019,santangeli2015_2_of_3,False,True
+1e-4 (main),888019,santangeli2015_no_q_v1,False,True
+1e-4 (main),903690,santangeli2015_2_of_3,False,True
+1e-4 (main),903690,santangeli2015_avl_avr_gt_1_85,False,True
+1e-4 (main),903690,yamada2010_avl_avr_gt_1_75,False,True
+1e-4 (main),914921,piers_q_I,True,False
+1e-4 (main),914921,valles_q_lead_I,True,False
+1e-4 (main),916739,santangeli2015_2_of_3,False,True
+1e-4 (main),916739,santangeli2015_no_q_v1,False,True
+1e-4 (main),922658,piers_q_I,True,False
+1e-4 (main),922658,valles_4step,True,False
+1e-4 (main),922658,valles_q_lead_I,True,False
+1e-4 (main),923938,piers_abs_q_inf,True,False
+1e-4 (main),923938,valles_no_inferior_q,True,False
+1e-4 (main),929662,piers_q_I,True,False
+1e-4 (main),929662,valles_q_lead_I,True,False
+1e-4 (main),933908,piers_q_I,True,False
+1e-4 (main),933908,valles_q_lead_I,True,False
+1e-4 (main),954933,piers_q_I,True,False
+1e-4 (main),954933,valles_q_lead_I,True,False
+1e-4 (main),956618,santangeli2015_2_of_3,False,
+1e-4 (main),956618,santangeli2015_no_q_v1,False,True
+1e-4 (main),956618,santangeli2015_rs_v1_gt_2,False,
+1e-4 (main),962438,jauregui2012_avl_avr_lt_1_45,False,True
+1e-4 (main),962438,santangeli2015_no_q_v1,False,True
+1e-4 (main),962438,yamada2010_avl_avr_gt_1_1,True,False
+1e-4 (main),970087,jauregui2012_avl_avr_lt_1_45,False,True
+1e-4 (main),970087,piers_q_I,True,False
+1e-4 (main),970087,santangeli2015_avl_avr_gt_1_85,True,False
+1e-4 (main),970087,santangeli2015_no_q_v1,False,True
+1e-4 (main),970087,valles_4step,True,False
+1e-4 (main),970087,valles_q_lead_I,True,False
+1e-4 (main),970087,yamada2010_avl_avr_gt_1_1,True,False
+1e-4 (main),970087,yamada2010_avl_avr_gt_1_75,True,False
+1e-4 (main),973061,piers_q_I,True,False
+1e-4 (main),973061,santangeli2015_2_of_3,False,
+1e-4 (main),973061,santangeli2015_no_q_v1,False,True
+1e-4 (main),973061,santangeli2015_rs_v1_gt_2,False,
+1e-4 (main),973061,valles_4step,True,False
+1e-4 (main),973061,valles_q_lead_I,True,False
+1e-4 (main),976359,piers_q_I,True,False
+1e-4 (main),976359,valles_4step,True,False
+1e-4 (main),976359,valles_q_lead_I,True,False
+1e-4 (main),976401,piers_q_I,True,False
+1e-4 (main),976401,santangeli2015_no_q_v1,False,True
+1e-4 (main),976401,valles_4step,True,False
+1e-4 (main),976401,valles_q_lead_I,True,False
+1e-4 (main),988990,santangeli2015_2_of_3,False,True
+1e-4 (main),988990,santangeli2015_avl_avr_gt_1_85,False,True
+1e-4 (main),998419,santangeli2015_no_q_v1,False,True
+5e-5,1003838,piers_q_I,True,False
+5e-5,1003838,valles_4step,True,False
+5e-5,1003838,valles_q_lead_I,True,False
+5e-5,1009731,piers_q_I,True,False
+5e-5,1009731,valles_4step,True,False
+5e-5,1009731,valles_q_lead_I,True,False
+5e-5,1011746,piers_q_I,True,False
+5e-5,1011746,valles_q_lead_I,True,False
+5e-5,1012874,piers_q_I,True,False
+5e-5,1012874,valles_4step,True,False
+5e-5,1012874,valles_q_lead_I,True,False
+5e-5,1014570,piers_q_I,True,False
+5e-5,1014570,valles_q_lead_I,True,False
+5e-5,1016466,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,1020065,santangeli2015_2_of_3,False,
+5e-5,1020065,santangeli2015_no_q_v1,False,True
+5e-5,1020065,santangeli2015_rs_v1_gt_2,False,
+5e-5,1022064,piers_q_I,True,False
+5e-5,1022064,valles_4step,True,False
+5e-5,1022064,valles_q_lead_I,True,False
+5e-5,1024809,piers_q_I,True,False
+5e-5,1024809,valles_4step,True,False
+5e-5,1024809,valles_q_lead_I,True,False
+5e-5,1025769,santangeli2015_2_of_3,False,
+5e-5,1025769,santangeli2015_no_q_v1,False,True
+5e-5,1025769,santangeli2015_rs_v1_gt_2,False,
+5e-5,1026923,santangeli2015_2_of_3,False,True
+5e-5,1026923,santangeli2015_no_q_v1,False,True
+5e-5,1029683,piers_q_I,True,False
+5e-5,1029683,valles_q_lead_I,True,False
+5e-5,1030919,piers_q_I,True,False
+5e-5,1030919,valles_q_lead_I,True,False
+5e-5,1033064,piers_q_I,True,False
+5e-5,1033064,valles_q_lead_I,True,False
+5e-5,1035943,jauregui2012_avl_avr_lt_1_45,False,
+5e-5,1035943,santangeli2015_avl_avr_gt_1_85,True,
+5e-5,1035943,yamada2010_avl_avr_gt_1_1,True,
+5e-5,1035943,yamada2010_avl_avr_gt_1_75,True,
+5e-5,1067416,santangeli2015_2_of_3,False,True
+5e-5,1067416,santangeli2015_no_q_v1,False,True
+5e-5,1067551,santangeli2015_2_of_3,False,
+5e-5,1067551,santangeli2015_no_q_v1,False,True
+5e-5,1067551,santangeli2015_rs_v1_gt_2,False,
+5e-5,1076905,piers_q_I,True,False
+5e-5,1076905,santangeli2015_2_of_3,False,True
+5e-5,1076905,santangeli2015_no_q_v1,False,True
+5e-5,1076905,valles_q_lead_I,True,False
+5e-5,707971,santangeli2015_2_of_3,False,True
+5e-5,707971,santangeli2015_avl_avr_gt_1_85,False,True
+5e-5,707971,yamada2010_avl_avr_gt_1_75,False,True
+5e-5,708534,santangeli2015_2_of_3,False,True
+5e-5,708534,santangeli2015_no_q_v1,False,True
+5e-5,740908,piers_q_I,True,False
+5e-5,740908,valles_q_lead_I,True,False
+5e-5,757870,piers_q_I,True,False
+5e-5,757870,valles_4step,True,False
+5e-5,757870,valles_q_lead_I,True,False
+5e-5,767156,santangeli2015_2_of_3,False,True
+5e-5,767156,santangeli2015_no_q_v1,False,True
+5e-5,781708,piers_q_I,True,False
+5e-5,781708,valles_4step,True,False
+5e-5,781708,valles_q_lead_I,True,False
+5e-5,789853,piers_q_I,True,False
+5e-5,789853,valles_4step,True,False
+5e-5,789853,valles_q_lead_I,True,False
+5e-5,791097,piers_q_I,True,False
+5e-5,791097,valles_q_lead_I,True,False
+5e-5,792062,piers_q_I,True,False
+5e-5,792062,santangeli2015_2_of_3,False,True
+5e-5,792062,santangeli2015_no_q_v1,False,True
+5e-5,792062,valles_q_lead_I,True,False
+5e-5,792403,piers_q_I,True,False
+5e-5,792403,valles_4step,True,False
+5e-5,792403,valles_q_lead_I,True,False
+5e-5,809339,piers_q_I,True,False
+5e-5,809339,valles_q_lead_I,True,False
+5e-5,810079,santangeli2015_2_of_3,False,True
+5e-5,810079,santangeli2015_no_q_v1,False,True
+5e-5,810553,jauregui2012_avl_avr_lt_1_45,False,True
+5e-5,810553,santangeli2015_avl_avr_gt_1_85,True,False
+5e-5,810553,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,810553,yamada2010_avl_avr_gt_1_75,True,False
+5e-5,810553,yamada2010_iii_ii_gt_1_25_and_avl_avr_gt_1_75,True,False
+5e-5,811736,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,812967,piers_q_I,True,False
+5e-5,812967,santangeli2015_2_of_3,False,True
+5e-5,812967,santangeli2015_no_q_v1,False,True
+5e-5,812967,santangeli2015_rs_v1_gt_2,False,
+5e-5,812967,valles_4step,True,False
+5e-5,812967,valles_q_lead_I,True,False
+5e-5,813395,santangeli2015_2_of_3,False,True
+5e-5,813395,santangeli2015_no_q_v1,False,True
+5e-5,822003,piers_q_I,True,False
+5e-5,822003,valles_4step,True,False
+5e-5,822003,valles_q_lead_I,True,False
+5e-5,823540,jauregui2012_avl_avr_lt_1_45,False,True
+5e-5,823540,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,825432,piers_q_I,True,False
+5e-5,825432,valles_4step,True,False
+5e-5,825432,valles_q_lead_I,True,False
+5e-5,833657,santangeli2015_2_of_3,False,True
+5e-5,833657,santangeli2015_no_q_v1,False,True
+5e-5,836510,piers_q_I,True,False
+5e-5,836510,valles_4step,True,False
+5e-5,836510,valles_q_lead_I,True,False
+5e-5,837563,santangeli2015_2_of_3,False,
+5e-5,837563,santangeli2015_no_q_v1,False,True
+5e-5,837563,santangeli2015_rs_v1_gt_2,False,
+5e-5,846421,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,847596,piers_q_I,True,False
+5e-5,847596,valles_4step,True,False
+5e-5,847596,valles_q_lead_I,True,False
+5e-5,848620,jauregui2012_avl_avr_lt_1_45,False,
+5e-5,848620,piers_q_I,True,False
+5e-5,848620,santangeli2015_2_of_3,True,
+5e-5,848620,santangeli2015_avl_avr_gt_1_85,True,
+5e-5,848620,valles_4step,True,False
+5e-5,848620,valles_q_lead_I,True,False
+5e-5,848620,yamada2010_avl_avr_gt_1_1,True,
+5e-5,848620,yamada2010_avl_avr_gt_1_75,True,
+5e-5,848620,yamada2010_iii_ii_gt_1_25_and_avl_avr_gt_1_75,True,
+5e-5,855840,piers_q_I,True,False
+5e-5,855840,valles_4step,True,False
+5e-5,855840,valles_q_lead_I,True,False
+5e-5,858661,santangeli2015_2_of_3,False,True
+5e-5,858661,santangeli2015_no_q_v1,False,True
+5e-5,859568,piers_q_I,True,False
+5e-5,859568,valles_4step,True,False
+5e-5,859568,valles_q_lead_I,True,False
+5e-5,861583,piers_q_I,True,False
+5e-5,861583,valles_q_lead_I,True,False
+5e-5,861759,piers_q_I,True,False
+5e-5,861759,valles_4step,True,False
+5e-5,861759,valles_q_lead_I,True,False
+5e-5,864337,piers_q_I,True,False
+5e-5,864337,valles_4step,True,False
+5e-5,864337,valles_q_lead_I,True,False
+5e-5,864704,santangeli2015_2_of_3,False,True
+5e-5,864704,santangeli2015_no_q_v1,False,True
+5e-5,865580,santangeli2015_2_of_3,False,True
+5e-5,865580,santangeli2015_no_q_v1,False,True
+5e-5,865749,piers_q_I,True,False
+5e-5,865749,santangeli2015_2_of_3,False,True
+5e-5,865749,santangeli2015_no_q_v1,False,True
+5e-5,865749,valles_4step,True,False
+5e-5,865749,valles_q_lead_I,True,False
+5e-5,869487,santangeli2015_2_of_3,False,True
+5e-5,869487,santangeli2015_no_q_v1,False,True
+5e-5,872336,piers_q_I,True,False
+5e-5,872336,valles_q_lead_I,True,False
+5e-5,872987,piers_q_I,True,False
+5e-5,872987,valles_4step,True,False
+5e-5,872987,valles_q_lead_I,True,False
+5e-5,872987,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,873791,piers_q_I,True,False
+5e-5,873791,valles_4step,True,False
+5e-5,873791,valles_q_lead_I,True,False
+5e-5,875326,jauregui2012_avl_avr_lt_1_45,True,False
+5e-5,875326,santangeli2015_2_of_3,False,True
+5e-5,875326,santangeli2015_avl_avr_gt_1_85,False,True
+5e-5,875326,yamada2010_avl_avr_gt_1_75,False,True
+5e-5,875515,jauregui2012_avl_avr_lt_1_45,False,True
+5e-5,875515,santangeli2015_avl_avr_gt_1_85,True,False
+5e-5,875515,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,875515,yamada2010_avl_avr_gt_1_75,True,False
+5e-5,875515,yamada2010_iii_ii_gt_1_25_and_avl_avr_gt_1_75,True,False
+5e-5,877489,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,880806,piers_q_I,True,False
+5e-5,880806,valles_4step,True,False
+5e-5,880806,valles_q_lead_I,True,False
+5e-5,882311,piers_q_I,True,False
+5e-5,882311,valles_4step,True,False
+5e-5,882311,valles_q_lead_I,True,False
+5e-5,882325,santangeli2015_2_of_3,False,True
+5e-5,882325,santangeli2015_no_q_v1,False,True
+5e-5,883440,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,886784,piers_q_I,True,False
+5e-5,886784,valles_q_lead_I,True,False
+5e-5,888019,piers_q_I,True,False
+5e-5,888019,santangeli2015_2_of_3,False,
+5e-5,888019,santangeli2015_no_q_v1,False,True
+5e-5,888019,santangeli2015_rs_v1_gt_2,False,
+5e-5,888019,valles_4step,True,False
+5e-5,888019,valles_q_lead_I,True,False
+5e-5,897211,jauregui2012_avl_avr_lt_1_45,False,True
+5e-5,897211,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,898498,piers_q_I,True,False
+5e-5,898498,valles_4step,True,False
+5e-5,898498,valles_q_lead_I,True,False
+5e-5,903690,santangeli2015_2_of_3,False,True
+5e-5,903690,santangeli2015_avl_avr_gt_1_85,False,True
+5e-5,903690,yamada2010_avl_avr_gt_1_75,False,True
+5e-5,904933,piers_q_I,True,False
+5e-5,904933,valles_4step,True,False
+5e-5,904933,valles_q_lead_I,True,False
+5e-5,905245,santangeli2015_2_of_3,False,True
+5e-5,905245,santangeli2015_no_q_v1,False,True
+5e-5,911986,piers_q_I,False,True
+5e-5,911986,valles_4step,False,True
+5e-5,911986,valles_q_lead_I,False,True
+5e-5,914921,piers_q_I,True,False
+5e-5,914921,valles_q_lead_I,True,False
+5e-5,916739,santangeli2015_2_of_3,False,True
+5e-5,916739,santangeli2015_no_q_v1,False,True
+5e-5,917348,piers_q_I,True,False
+5e-5,917348,valles_4step,True,False
+5e-5,917348,valles_q_lead_I,True,False
+5e-5,919232,jauregui2012_avl_avr_lt_1_45,True,False
+5e-5,919232,santangeli2015_2_of_3,False,True
+5e-5,919232,santangeli2015_avl_avr_gt_1_85,False,True
+5e-5,919232,yamada2010_avl_avr_gt_1_1,False,True
+5e-5,919232,yamada2010_avl_avr_gt_1_75,False,True
+5e-5,921728,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,922658,piers_q_I,True,False
+5e-5,922658,valles_4step,True,False
+5e-5,922658,valles_q_lead_I,True,False
+5e-5,923938,piers_abs_q_inf,True,False
+5e-5,923938,valles_no_inferior_q,True,False
+5e-5,924315,santangeli2015_2_of_3,False,True
+5e-5,924315,santangeli2015_no_q_v1,False,True
+5e-5,924959,piers_q_I,True,False
+5e-5,924959,valles_4step,True,False
+5e-5,924959,valles_q_lead_I,True,False
+5e-5,928596,piers_q_I,True,False
+5e-5,928596,valles_4step,True,False
+5e-5,928596,valles_q_lead_I,True,False
+5e-5,929662,piers_q_I,True,False
+5e-5,929662,valles_q_lead_I,True,False
+5e-5,930882,piers_q_I,True,False
+5e-5,930882,valles_q_lead_I,True,False
+5e-5,933908,piers_q_I,True,False
+5e-5,933908,valles_q_lead_I,True,False
+5e-5,935074,jauregui2012_avl_avr_lt_1_45,False,True
+5e-5,935074,santangeli2015_2_of_3,False,
+5e-5,935074,santangeli2015_no_q_v1,False,True
+5e-5,935074,santangeli2015_rs_v1_gt_2,False,
+5e-5,935074,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,938165,valles_q_lead_I,True,False
+5e-5,940412,santangeli2015_no_q_v1,False,True
+5e-5,944160,santangeli2015_2_of_3,False,True
+5e-5,944160,santangeli2015_no_q_v1,False,True
+5e-5,950311,santangeli2015_2_of_3,False,True
+5e-5,950311,santangeli2015_no_q_v1,False,True
+5e-5,953509,piers_q_I,True,False
+5e-5,953509,valles_q_lead_I,True,False
+5e-5,954735,piers_q_I,True,False
+5e-5,954735,valles_4step,True,False
+5e-5,954735,valles_q_lead_I,True,False
+5e-5,954933,jauregui2012_avl_avr_lt_1_45,True,False
+5e-5,954933,piers_q_I,True,False
+5e-5,954933,santangeli2015_2_of_3,False,True
+5e-5,954933,santangeli2015_avl_avr_gt_1_85,False,True
+5e-5,954933,valles_q_lead_I,True,False
+5e-5,954933,yamada2010_avl_avr_gt_1_75,False,True
+5e-5,954965,santangeli2015_2_of_3,False,True
+5e-5,954965,santangeli2015_no_q_v1,False,True
+5e-5,956618,santangeli2015_2_of_3,False,
+5e-5,956618,santangeli2015_no_q_v1,False,True
+5e-5,956618,santangeli2015_rs_v1_gt_2,False,
+5e-5,957816,piers_q_I,True,False
+5e-5,957816,valles_4step,True,False
+5e-5,957816,valles_q_lead_I,True,False
+5e-5,959162,piers_q_I,True,False
+5e-5,959162,valles_q_lead_I,True,False
+5e-5,962438,jauregui2012_avl_avr_lt_1_45,False,True
+5e-5,962438,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,962668,piers_q_I,True,False
+5e-5,962668,valles_4step,True,False
+5e-5,962668,valles_q_lead_I,True,False
+5e-5,969272,piers_q_I,True,False
+5e-5,969272,valles_4step,True,False
+5e-5,969272,valles_q_lead_I,True,False
+5e-5,970087,jauregui2012_avl_avr_lt_1_45,False,True
+5e-5,970087,piers_q_I,True,False
+5e-5,970087,santangeli2015_avl_avr_gt_1_85,True,False
+5e-5,970087,valles_4step,True,False
+5e-5,970087,valles_q_lead_I,True,False
+5e-5,970087,yamada2010_avl_avr_gt_1_1,True,False
+5e-5,970087,yamada2010_avl_avr_gt_1_75,True,False
+5e-5,973061,piers_q_I,True,False
+5e-5,973061,santangeli2015_2_of_3,False,
+5e-5,973061,santangeli2015_no_q_v1,False,True
+5e-5,973061,santangeli2015_rs_v1_gt_2,False,
+5e-5,973061,valles_4step,True,False
+5e-5,973061,valles_q_lead_I,True,False
+5e-5,976359,piers_q_I,True,False
+5e-5,976359,valles_4step,True,False
+5e-5,976359,valles_q_lead_I,True,False
+5e-5,976913,piers_q_I,True,False
+5e-5,976913,valles_4step,True,False
+5e-5,976913,valles_q_lead_I,True,False
+5e-5,997591,piers_q_I,True,False
+5e-5,997591,valles_4step,True,False
+5e-5,997591,valles_q_lead_I,True,False
+5e-5,999741,piers_q_I,True,False
+5e-5,999741,valles_4step,True,False
+5e-5,999741,valles_q_lead_I,True,False
+2e-4,1000364,piers_q_I,False,True
+2e-4,1000364,valles_q_lead_I,False,True
+2e-4,1009731,santangeli2015_no_q_v1,False,True
+2e-4,1012874,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,1012874,santangeli2015_2_of_3,True,False
+2e-4,1012874,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,1012874,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,1021446,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,1021446,santangeli2015_2_of_3,True,False
+2e-4,1021446,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,1021446,yamada2010_avl_avr_gt_1_1,True,False
+2e-4,1021446,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,1022064,yamada2010_avl_avr_gt_1_1,False,True
+2e-4,1024809,piers_q_I,True,False
+2e-4,1024809,valles_4step,True,False
+2e-4,1024809,valles_q_lead_I,True,False
+2e-4,1024883,piers_q_I,True,False
+2e-4,1024883,valles_4step,True,False
+2e-4,1024883,valles_q_lead_I,True,False
+2e-4,1029683,santangeli2015_no_q_v1,False,True
+2e-4,1034448,piers_q_I,True,False
+2e-4,1034448,valles_4step,True,False
+2e-4,1034448,valles_q_lead_I,True,False
+2e-4,1036425,piers_q_I,True,False
+2e-4,1036425,valles_4step,True,False
+2e-4,1036425,valles_q_lead_I,True,False
+2e-4,1064886,santangeli2015_no_q_v1,False,True
+2e-4,1067551,piers_q_I,True,False
+2e-4,1067551,valles_q_lead_I,True,False
+2e-4,702840,santangeli2015_no_q_v1,True,False
+2e-4,707971,santangeli2015_2_of_3,True,False
+2e-4,707971,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,707971,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,743463,piers_q_I,False,True
+2e-4,743463,valles_4step,False,True
+2e-4,743463,valles_q_lead_I,False,True
+2e-4,766688,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,766688,piers_q_I,True,False
+2e-4,766688,santangeli2015_2_of_3,True,False
+2e-4,766688,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,766688,valles_4step,True,False
+2e-4,766688,valles_q_lead_I,True,False
+2e-4,766688,yamada2010_avl_avr_gt_1_1,True,False
+2e-4,766688,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,790920,piers_q_I,False,True
+2e-4,790920,valles_4step,False,True
+2e-4,790920,valles_q_lead_I,False,True
+2e-4,791097,santangeli2015_no_q_v1,False,True
+2e-4,793530,piers_abs_q_inf,False,True
+2e-4,793530,valles_4step_step,1,4
+2e-4,793530,valles_no_inferior_q,False,True
+2e-4,805788,jauregui2012_avl_avr_lt_1_45,,True
+2e-4,805788,santangeli2015_2_of_3,,False
+2e-4,805788,santangeli2015_avl_avr_gt_1_85,,False
+2e-4,805788,yamada2010_avl_avr_gt_1_1,,False
+2e-4,805788,yamada2010_avl_avr_gt_1_75,,False
+2e-4,808536,santangeli2015_no_q_v1,False,True
+2e-4,809339,piers_q_I,True,False
+2e-4,809339,valles_q_lead_I,True,False
+2e-4,810079,santangeli2015_no_q_v1,False,True
+2e-4,812967,santangeli2015_2_of_3,False,True
+2e-4,812967,santangeli2015_no_q_v1,False,True
+2e-4,833884,jauregui2012_avl_avr_lt_1_45,True,False
+2e-4,833884,yamada2010_avl_avr_gt_1_1,False,True
+2e-4,833884,yamada2010_avl_avr_gt_1_75,False,True
+2e-4,844653,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,844653,santangeli2015_2_of_3,True,False
+2e-4,844653,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,844653,yamada2010_avl_avr_gt_1_1,True,False
+2e-4,844653,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,848620,jauregui2012_avl_avr_lt_1_45,False,
+2e-4,848620,piers_abs_q_inf,False,True
+2e-4,848620,santangeli2015_2_of_3,False,
+2e-4,848620,santangeli2015_avl_avr_gt_1_85,True,
+2e-4,848620,santangeli2015_no_q_v1,False,True
+2e-4,848620,valles_4step_step,1,4
+2e-4,848620,valles_no_inferior_q,False,True
+2e-4,848620,yamada2010_avl_avr_gt_1_1,True,
+2e-4,848620,yamada2010_avl_avr_gt_1_75,True,
+2e-4,851385,santangeli2015_2_of_3,False,True
+2e-4,851385,santangeli2015_no_q_v1,False,True
+2e-4,852061,santangeli2015_no_q_v1,True,False
+2e-4,865749,santangeli2015_2_of_3,False,True
+2e-4,865749,santangeli2015_no_q_v1,False,True
+2e-4,868445,santangeli2015_no_q_v1,True,False
+2e-4,869956,santangeli2015_no_q_v1,False,True
+2e-4,877489,yamada2010_avl_avr_gt_1_1,True,False
+2e-4,885118,piers_q_I,False,True
+2e-4,885118,valles_4step,False,True
+2e-4,885118,valles_q_lead_I,False,True
+2e-4,896260,piers_q_I,True,False
+2e-4,896260,santangeli2015_no_q_v1,False,True
+2e-4,896260,valles_q_lead_I,True,False
+2e-4,909086,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,909086,santangeli2015_2_of_3,True,False
+2e-4,909086,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,909086,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,914921,piers_abs_q_inf,True,False
+2e-4,914921,piers_q_I,True,False
+2e-4,914921,valles_4step,True,False
+2e-4,914921,valles_4step_step,3,1
+2e-4,914921,valles_no_inferior_q,True,False
+2e-4,914921,valles_q_lead_I,True,False
+2e-4,919232,piers_q_I,False,True
+2e-4,919232,valles_4step,False,True
+2e-4,919232,valles_q_lead_I,False,True
+2e-4,922658,piers_q_I,True,False
+2e-4,922658,santangeli2015_no_q_v1,True,False
+2e-4,922658,valles_4step,True,False
+2e-4,922658,valles_q_lead_I,True,False
+2e-4,928501,santangeli2015_no_q_v1,False,True
+2e-4,928596,piers_q_I,True,False
+2e-4,928596,valles_4step,True,False
+2e-4,928596,valles_q_lead_I,True,False
+2e-4,933908,piers_q_I,True,False
+2e-4,933908,valles_q_lead_I,True,False
+2e-4,937352,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,937352,piers_abs_q_inf,False,True
+2e-4,937352,santangeli2015_2_of_3,True,False
+2e-4,937352,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,937352,valles_4step_step,1,4
+2e-4,937352,valles_no_inferior_q,False,True
+2e-4,937352,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,938165,jauregui2012_avl_avr_lt_1_45,False,
+2e-4,938165,santangeli2015_avl_avr_gt_1_85,True,
+2e-4,938165,yamada2010_avl_avr_gt_1_1,True,
+2e-4,938165,yamada2010_avl_avr_gt_1_75,True,
+2e-4,951465,santangeli2015_no_q_v1,False,True
+2e-4,954933,jauregui2012_avl_avr_lt_1_45,,False
+2e-4,954933,piers_q_I,True,False
+2e-4,954933,santangeli2015_2_of_3,,True
+2e-4,954933,santangeli2015_avl_avr_gt_1_85,,True
+2e-4,954933,valles_q_lead_I,True,False
+2e-4,954933,yamada2010_avl_avr_gt_1_1,,True
+2e-4,954933,yamada2010_avl_avr_gt_1_75,,True
+2e-4,962438,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,962438,yamada2010_avl_avr_gt_1_1,True,False
+2e-4,966796,piers_q_I,True,False
+2e-4,966796,valles_4step,True,False
+2e-4,966796,valles_q_lead_I,True,False
+2e-4,970087,jauregui2012_avl_avr_lt_1_45,False,True
+2e-4,970087,piers_q_I,True,False
+2e-4,970087,santangeli2015_avl_avr_gt_1_85,True,False
+2e-4,970087,santangeli2015_no_q_v1,False,True
+2e-4,970087,valles_4step,True,False
+2e-4,970087,valles_q_lead_I,True,False
+2e-4,970087,yamada2010_avl_avr_gt_1_1,True,False
+2e-4,970087,yamada2010_avl_avr_gt_1_75,True,False
+2e-4,973061,santangeli2015_no_q_v1,False,True
+2e-4,986604,jauregui2012_avl_avr_lt_1_45,True,False
+2e-4,986604,santangeli2015_2_of_3,False,True
+2e-4,986604,santangeli2015_avl_avr_gt_1_85,False,True
+2e-4,986604,yamada2010_avl_avr_gt_1_1,False,True
+2e-4,986604,yamada2010_avl_avr_gt_1_75,False,True
+2e-4,986604,yamada2010_iii_ii_gt_1_25_and_avl_avr_gt_1_75,False,True
+2e-4,991591,santangeli2015_no_q_v1,False,True
+2e-4,992913,piers_abs_q_inf,False,True
+2e-4,992913,santangeli2015_no_q_v1,False,True
+2e-4,992913,valles_4step_step,1,4
+2e-4,992913,valles_no_inferior_q,False,True

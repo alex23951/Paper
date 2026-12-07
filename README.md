@@ -44,6 +44,7 @@ author's direction; the article's Acknowledgements give the details.
 Code: MIT (see `LICENSE`). Plan, outputs and documents: CC BY 4.0. The ECG data keep their CC0 waiver.
 
 ## Citation
-Please cite the article and this archive (see `CITATION.cff`; the DOI comes from Zenodo).
+Please cite the article and this archive. Release 1.0.0 is archived at Zenodo:
+https://doi.org/10.5281/zenodo.24925460 (all versions: https://doi.org/10.5281/zenodo.24925459). See `CITATION.cff`.
 
 Repository: https://github.com/alex23951/Paper

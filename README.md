@@ -57,6 +57,7 @@ author's direction; the article's Acknowledgements give the details.
 - 1.0.2 (8 Dec 2026): a post hoc check after a follow-up of the outside audit: the order of the package's two QRS
   ends, and the Daniels maximum deflection index with the later of the two (`code/posthoc_qrs_end_order_2026_12_08.py`,
   `outputs/2026-12-08-post-hoc/`, plan addendum of 8 Dec 2026). No number of release 1.0.1 changed.
+  Archive: https://doi.org/10.5281/zenodo.24969791.
 - 1.0.1 (7 Dec 2026): post hoc checks after an outside audit of the draft (`code/posthoc_2026_12_07.py`,
   `code/posthoc_qrs_end_choice_2026_12_07.py`, `outputs/2026-12-07-post-hoc/`, plan addendum of 7 Dec 2026); the
   author's marks of 19 Oct 2026, which `code/added_controls.py` needs and release 1.0.0 lacked
@@ -70,7 +71,7 @@ Code: MIT (see `LICENSE`). Plan, outputs and documents: CC BY 4.0. The ECG data 
 
 ## Citation
 Please cite the article and this archive. Every release is archived at Zenodo; all versions:
-https://doi.org/10.5281/zenodo.24925459. Release 1.0.1: https://doi.org/10.5281/zenodo.24953583. Release 1.0.0:
-https://doi.org/10.5281/zenodo.24925460. See `CITATION.cff`.
+https://doi.org/10.5281/zenodo.24925459. Release 1.0.2: https://doi.org/10.5281/zenodo.24969791. Release 1.0.1:
+https://doi.org/10.5281/zenodo.24953583. Release 1.0.0: https://doi.org/10.5281/zenodo.24925460. See `CITATION.cff`.
 
 Repository: https://github.com/alex23951/Paper

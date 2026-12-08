@@ -270,3 +270,52 @@ Later the same day (19:00 UTC), still post hoc and with no stored number changin
   limit; Results, Discussion and Conclusions say that pattern and site cannot be separated. For (c), the Discussion
   paragraph quotes the P2 medians of the AMC and RVOT records; all groups are in Results S6 of the Supplement.
 Every change to the draft is listed in audit-fixes-2026-12-07/CHANGES.md (doc revision 241 to 279).
+
+## Post hoc addendum, 8 Dec 2026, 05:43 UTC: follow-up of the outside audit
+Added after every result had been seen. On 8 Dec the author passed on the audit's follow-up report
+(AI_ECG_Followup.pdf, written against doc rev 240; copy in notes/A/2026-12-08-audit-followup/). Its four numbered
+changes to the draft are (a) to (d) of the 7 Dec addendum and were already in the draft (doc rev 284), as were P1 and
+P2. What it adds is below. No stored number changes; the main analysis and E1-E8 are untouched, and nothing below is
+a new criterion or cut-off.
+
+Wording (no analysis):
+- (e) Negative control. E7 calls the narrowest beat group of each strip, with a template QRS under 120 ms, "normally
+  conducted beats" and states that they are activated through the His-Purkinje system. No step of the pipeline checks
+  their rhythm (added_controls.py has no P-wave or regularity test), so the name rests on QRS duration alone. The
+  paper says so (Methods, Methods S4, Limitations). The name and every number stay.
+- (f) Table 4. Its Wilson and Newcombe intervals assume independent observations. Pace maps or VTs from the same
+  patient are not independent (the 67 pace maps of Valles et al. came from 14 patients), and the Daniels group size is
+  inferred; the note under the table says so. The intervals stay, as decided for the reframing (5 Dec amendment).
+- (g) "False for planning". The sentence "A positive call in this set is false for planning, since no epicardial
+  ablation was needed" claims more than the dataset holds: it records where ablation succeeded, not a decision about
+  epicardial access. Proposed wording: "a call despite successful ablation at the recorded site, without epicardial
+  ablation". This is the author's choice (decision card of 8 Dec).
+- (h) "Latest offset in any lead". The package finds two QRS ends by one rule (combined slope below 10 % of its peak,
+  staying down): one from the eight independent leads (offset_any_lead_ms; QRS duration and the Daniels MDI use it)
+  and one from V1 to V6 (offset_precordial_ms; pseudo-delta and the Valles MDI use it). The paper called the first
+  "the latest offset in any lead". It is not the later of the two in every record (P4), because each end is relative
+  to the peak of its own combined slope. The description is corrected; no measurement is changed.
+
+Descriptive check (post hoc, labelled so wherever used). Its result had been seen before this was written: the
+follow-up reported it for the primary set (eight-lead end before the precordial end in 22 of 144; one Daniels MDI
+from 0.415 to 0.625; 18 to 19 of 144) and a scratch run here at about 05:32 UTC reproduced that.
+- P4: for every analysed record, both QRS ends from the captured segments with the unchanged package, and the Daniels
+  MDI recomputed by its unchanged rule with the later of the two ends as the QRS end (the largest deflection of each
+  precordial lead is searched again up to that end). Reported: how often the eight-lead end falls before the
+  precordial end and by how much, by origin group; the Daniels MDI >= 0.55 rate under both ends; the records whose
+  call changes; the group medians of QRS duration under both ends. The script asserts, for every record, that the
+  stored QRS durations, the stored Daniels MDI and its stored call are reproduced before anything is recomputed.
+  The stored analysis stays the primary one; the Valles MDI, which is defined on the precordial end, is not
+  recomputed. This is the author's choice as well (same card); if the author declines, P4 leaves the paper and (h) stays.
+Code: code/analysis/zheng_paper/posthoc_qrs_end_order_2026_12_08.py. Outputs: amendment-2026-12-08-posthoc/
+(P4_qrs_end_order_per_record.csv, P4_qrs_end_order_by_group.csv, summary_qrs_end_order.json).
+
+Run at 05:43 UTC, twice, with identical output. The eight-lead end fell before the precordial end in 39 of 316
+analysed records (22 of the 144 of the primary set, all RVOT; 16 pulmonary-cusp, 1 aortic-cusp), by a median 0.5 ms
+and at most 17.5 ms (primary set 0.75 and 9.0 ms). With the later end, Daniels MDI >= 0.55 was positive in 19
+instead of 18 of 144 and in 66 of 316 as before; two calls changed (record 831663, RVOT without a sub-site label,
+0.4151 to 0.6254; record 924959, pulmonary cusp, 0.5513 to 0.5492). In 831663 the shortest lead under the stored end
+is V3, a transition lead whose R wave is smaller than the J-point level at the later end (seen on a plot, 8 Dec).
+Every change to the draft is listed in audit-followup-2026-12-08/CHANGES.md (doc revision 284 to 304).
+Alex chose "Keep both" on that card at 08:49:38 UTC on 8 Dec 2026: the wording of (g) and the check P4 stay in the
+paper. P4 goes into the public repository with release 1.0.2.

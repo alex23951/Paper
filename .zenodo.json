@@ -1,7 +1,7 @@
 {
   "title": "Code, plan and outputs for: Electrocardiographic criteria for an epicardial origin in outflow-tract ventricular arrhythmias eliminated without epicardial ablation",
   "upload_type": "software",
-  "description": "Analysis code, the dated analysis plan with its amendments, and the outputs for an article that measures how often published electrocardiographic criteria for an epicardial origin are positive in outflow-tract ventricular arrhythmias eliminated without epicardial ablation, in an open database (Zheng et al., Sci Data 2020), and how far each rate depends on the measurement definition. The ECG data are not included; they are public under CC0 at figshare (10.6084/m9.figshare.c.4668086.v2). Release 1.0.1 adds post hoc checks of 7 Dec 2026 and the reader marks that one analysis reads; no number of release 1.0.0 changed.",
+  "description": "Analysis code, the dated analysis plan with its amendments, and the outputs for an article that measures how often published electrocardiographic criteria for an epicardial origin are positive in outflow-tract ventricular arrhythmias eliminated without epicardial ablation, in an open database (Zheng et al., Sci Data 2020), and how far each rate depends on the measurement definition. The ECG data are not included; they are public under CC0 at figshare (10.6084/m9.figshare.c.4668086.v2). Release 1.0.1 added post hoc checks of 7 Dec 2026 and the reader marks that one analysis reads; release 1.0.2 adds a post hoc check of 8 Dec 2026 (the order of the two QRS ends). No number of release 1.0.0 changed.",
   "creators": [
     {
       "name": "Roungos, Alex",
@@ -9,7 +9,7 @@
     }
   ],
   "license": "mit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "keywords": [
     "electrocardiography",
     "premature ventricular contraction",

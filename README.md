@@ -9,9 +9,9 @@ Switzerland), submitted to EP Europace.
 - `code/`: the analysis scripts. `code/vendor/` holds unmodified copies of the measurement package
   ecg_depth_criteria 0.3.0 and its scoring scripts; `code/srs_fix.patch` and `code/vendor_srsfix/` hold the
   shortest-RS correction of 27 Oct 2026. `code/README.md` lists every run step, with the dated additions.
-- `plan/analysis-plan.md`: the analysis plan fixed on 26 Oct 2026, with its dated amendments (27 Oct, 5 Dec and
-  7 Dec 2026). The analyses added on 5 Dec 2026 are exploratory; those added after results had been seen, and the
-  checks of 7 Dec 2026, are marked post hoc in the plan and in the article.
+- `plan/analysis-plan.md`: the analysis plan fixed on 26 Oct 2026, with its dated amendments (27 Oct, 5 Dec,
+  7 Dec and 8 Dec 2026). The analyses added on 5 Dec 2026 are exploratory; those added after results had been seen,
+  and the checks of 7 and 8 Dec 2026, are marked post hoc in the plan and in the article.
 - `outputs/2026-10-27-shortest-rs-corrected/`: the main results reported in the article.
 - `outputs/2026-12-05-added-analyses/`: the analyses added on 5 Dec 2026 (fiducial shifts, a second onset rule,
   the pseudo-delta at fixed slopes, V1 pattern, reader marks, normally conducted beats), with their figures.
@@ -20,6 +20,9 @@ Switzerland), submitted to EP Europace.
   label (P1), the two slopes behind the main pseudo-delta rule (P2) and the four QRS-end candidates of 19 Oct 2026
   against the author's marks (P3). Its `figures/` folder holds Figure 1 of the article, which differs from the
   5 Dec file in one label.
+- `outputs/2026-12-08-post-hoc/`: the post hoc check of 8 Dec 2026, made after a follow-up of that audit: the order
+  of the package's two QRS ends in every analysed record, and the Daniels maximum deflection index recomputed with
+  the later of the two (P4). The stored analysis remains the primary one.
 - `inputs/reader-marks-2026-10-19/`: the author's blinded marks on 40 templates, which `code/added_controls.py`
   reads for the reader analysis (E6); its README says what the marks were first made for.
 - `outputs/2026-10-26-first-run/`: the first run, before the shortest-RS correction (kept for the record).
@@ -30,8 +33,8 @@ Switzerland), submitted to EP Europace.
 
 Paths in `code/README.md`, the plan and the reports that start with `notes/R/2026-10-26-zheng-paper/` refer to the
 project folder the work was done in. In this repository those files are under `plan/`, `outputs/` and `docs/`
-(`amendment-2026-12-07-posthoc/` is `outputs/2026-12-07-post-hoc/`), and `notes/A/2026-10-19-qrs-end/calibration/`
-is `inputs/reader-marks-2026-10-19/`.
+(`amendment-2026-12-07-posthoc/` is `outputs/2026-12-07-post-hoc/`, and `amendment-2026-12-08-posthoc/` is
+`outputs/2026-12-08-post-hoc/`), and `notes/A/2026-10-19-qrs-end/calibration/` is `inputs/reader-marks-2026-10-19/`.
 
 ## Data
 The ECGs are not included. They are public under a CC0 waiver at figshare (collection
@@ -39,7 +42,7 @@ The ECGs are not included. They are public under a CC0 waiver at figshare (colle
 `code/README.md` gives the file names and their MD5 checksums.
 
 ## Reproducing the results
-Python 3 with numpy, scipy, matplotlib, openpyxl and Pillow. The rerun of 5 Dec 2026 and the checks of 7 Dec 2026
+Python 3 with numpy, scipy, matplotlib, openpyxl and Pillow. The rerun of 5 Dec 2026 and the checks of 7 and 8 Dec 2026
 used Python 3.13.18, numpy 2.5.3, scipy 1.18.1 and matplotlib 3.11.2. Follow the numbered steps in
 `code/README.md`; run Python with `-I -B` and keep the downloaded data in a folder of its own.
 
@@ -51,6 +54,9 @@ The code, analyses, figures and first draft were produced with an AI assistant (
 author's direction; the article's Acknowledgements give the details.
 
 ## Releases
+- 1.0.2 (8 Dec 2026): a post hoc check after a follow-up of the outside audit: the order of the package's two QRS
+  ends, and the Daniels maximum deflection index with the later of the two (`code/posthoc_qrs_end_order_2026_12_08.py`,
+  `outputs/2026-12-08-post-hoc/`, plan addendum of 8 Dec 2026). No number of release 1.0.1 changed.
 - 1.0.1 (7 Dec 2026): post hoc checks after an outside audit of the draft (`code/posthoc_2026_12_07.py`,
   `code/posthoc_qrs_end_choice_2026_12_07.py`, `outputs/2026-12-07-post-hoc/`, plan addendum of 7 Dec 2026); the
   author's marks of 19 Oct 2026, which `code/added_controls.py` needs and release 1.0.0 lacked

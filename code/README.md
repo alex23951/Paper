@@ -90,3 +90,14 @@ new Figure 1 in notes/R/2026-10-26-zheng-paper/amendment-2026-12-07-posthoc/figu
 amendment-2026-12-05-controls/figures/). `graphical_abstract.py` adds to the message of its third panel how many of
 the RBBB-pattern records of the primary set come from the aortomitral continuity (13 of 15, read from the E5 output);
 hashes in notes/R/2026-10-26-zheng-paper/graphical-abstract/README.md.
+
+## 8 Dec 2026: post hoc check after the audit's follow-up (descriptive; no stored number changes)
+Plan: the section "Post hoc addendum, 8 Dec 2026" of notes/R/2026-10-26-zheng-paper/analysis-plan.md (P4). The
+result had been seen before the plan was written (reported by the audit's follow-up, reproduced in a scratch run).
+`python3 -I -B posthoc_qrs_end_order_2026_12_08.py captured ANALYSIS_DIR/per_record.csv OUT_DIR vendor_srsfix`
+(captured = the folder capture_inputs.py writes; ANALYSIS_DIR = amendment-2026-10-27-srs/outputs.) For every analysed
+record it reports the package's two QRS ends (eight independent leads; V1-V6) and the Daniels MDI recomputed with the
+later of the two, with counts by origin group and the group medians of QRS duration under both ends. It asserts that
+the stored QRS durations, the stored Daniels MDI and its stored call are reproduced for every record. Two runs gave
+identical files. Outputs: notes/R/2026-10-26-zheng-paper/amendment-2026-12-08-posthoc (a few seconds).
+In the public repository from release 1.0.2 (the author kept the check on 8 Dec 2026).

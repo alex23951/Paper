@@ -321,6 +321,7 @@ def main():
         ("Pseudo-delta >= 34 ms (main rule)", "Berruezo 2004, 27 endocardially ablated VTs", 2, 27, "reconstructed from 95 %; higher of two possible counts"),
         ("Pseudo-delta >= 34 ms (main rule)", "Valles 2010 re-test, 67 endocardial pace maps", 25, 67, "reconstructed from 63 %"),
         ("Pseudo-delta >= 34 ms (main rule)", "Hamon 2016, 82 endocardial PVCs, two readers", 10, 82, "reconstructed from 87.8 %"),
+        ("Pseudo-delta >= 34 ms (absolute-slope end, E4)", "Berruezo 2004, 27 endocardially ablated VTs", 1, 27, "reconstructed from 95 %; lower of two possible counts"),
         ("Pseudo-delta >= 34 ms (absolute-slope end, E4)", "Berruezo 2004, 27 endocardially ablated VTs", 2, 27, "reconstructed from 95 %; higher of two possible counts"),
         ("Pseudo-delta >= 34 ms (absolute-slope end, E4)", "Valles 2010 re-test, 67 endocardial pace maps", 25, 67, "reconstructed from 63 %"),
         ("Pseudo-delta >= 34 ms (absolute-slope end, E4)", "Hamon 2016, 82 endocardial PVCs, two readers", 10, 82, "reconstructed from 87.8 %"),

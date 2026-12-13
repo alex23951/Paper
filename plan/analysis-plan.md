@@ -319,3 +319,30 @@ is V3, a transition lead whose R wave is smaller than the J-point level at the l
 Every change to the draft is listed in audit-followup-2026-12-08/CHANGES.md (doc revision 284 to 304).
 Alex chose "Keep both" on that card at 08:49:38 UTC on 8 Dec 2026: the wording of (g) and the check P4 stay in the
 paper. P4 goes into the public repository with release 1.0.2.
+
+## Post hoc addendum, 13 Dec 2026, 21:47 UTC: one comparison that E1 names and the code left out
+Added after every result had been seen. The final check of the draft before submission (13 Dec 2026; record in
+presubmission-check-2026-12-13/CHECK.md) found one line missing in the comparator list of added_controls.py. E1 of
+the 5 Dec amendment gives the pseudo-delta count of Berruezo 2004 as "1/27 or 2/27 (95 %; both given)". The script
+compares the main rule with both counts, but the pseudo-delta ended at the fixed slope of 8 mV/s (E4) only with
+2 of 27, and Table 4 of the paper printed that one comparison. The missing comparison is added: the same line with
+1 of 27, marked "lower of two possible counts". Nothing else in the script changes. No criterion, cut-off, measuring
+setting or stored number changes, and the comparison is exploratory like all of E1.
+
+Its result had been seen before this was written (scratch run of the patched script in the cloud, 13 Dec, about
+12:50 UTC): 0 of 144 against 1 of 27 (3.7 %; Wilson 95 % interval 0.7 to 18.3), a difference of -3.7 percentage
+points (Newcombe 95 % interval -18.3 to 0.3). Against 2 of 27 the stored difference is -7.4 (-23.4 to -1.5): with the
+higher count the interval excludes zero, with the lower count it does not. Table 4 prints both, and the clause its
+note carried since the final check ("only the higher count ... is compared") goes.
+
+Checked in that scratch run: the unpatched script gave all nine files of amendment-2026-12-05-controls that it writes
+byte for byte; the patched script gave eight of them byte for byte, and E1_rates_beside_comparators.csv gained this
+one row and changed nowhere else; Figures 1, 3 and 4, redrawn from the patched outputs, were pixel for pixel the
+stored ones (Figure 4 reads only the main-rule rows of E1; the graphical abstract does not read E1).
+The author chose to add the comparison ("Yes, add it (release 1.0.3)", decision card, 13 Dec 2026, 21:42:36 UTC).
+Code: code/analysis/zheng_paper/added_controls.py (one added line). Output: amendment-2026-12-13-comparison/
+E1_rates_beside_comparators.csv, the whole file as the script now writes it (23 rows); the file of 5 Dec with 22 rows
+stays where it is and is not changed. In the public repository from release 1.0.3.
+Run at 21:47 UTC on 13 Dec 2026 with the script as changed (README step, inputs of the 5 Dec rerun): the same
+result. Eight files byte for byte, E1 with the one added row (sha256 a156d17d...bf97), and a separate recomputation
+of the two intervals without the project code gave the same numbers.

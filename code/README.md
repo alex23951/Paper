@@ -101,3 +101,14 @@ later of the two, with counts by origin group and the group medians of QRS durat
 the stored QRS durations, the stored Daniels MDI and its stored call are reproduced for every record. Two runs gave
 identical files. Outputs: notes/R/2026-10-26-zheng-paper/amendment-2026-12-08-posthoc (a few seconds).
 In the public repository from release 1.0.2 (the author kept the check on 8 Dec 2026).
+
+## 13 Dec 2026: one comparison added to E1 (exploratory; no stored number changes)
+Plan: the section "Post hoc addendum, 13 Dec 2026" of notes/R/2026-10-26-zheng-paper/analysis-plan.md. E1 of the plan
+gives the pseudo-delta count of Berruezo 2004 as 1 of 27 or 2 of 27. `added_controls.py` compared the pseudo-delta
+ended at the fixed slope of 8 mV/s (E4) only with 2 of 27. One line was added to its comparator list, so that
+E1_rates_beside_comparators.csv has one more row (23 instead of 22): 0 of 144 against 1 of 27, a difference of -3.7
+points (95 % interval -18.3 to 0.3). The result was known before the plan section was written.
+The run step is the one of 5 Dec above. The other eight files the script writes are byte for byte those of
+notes/R/2026-10-26-zheng-paper/amendment-2026-12-05-controls, which stays as it was written on 5 Dec; the new E1 file
+is in notes/R/2026-10-26-zheng-paper/amendment-2026-12-13-comparison, with a README. No figure reads the new row.
+In the public repository from release 1.0.3 (the author chose to add the comparison on 13 Dec 2026).

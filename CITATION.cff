@@ -8,12 +8,15 @@ authors:
     affiliation: "Herz-Neuro-Zentrum Bodensee (HZNB), Münsterlingen, Switzerland"
 version: "1.0.3"
 repository-code: "https://github.com/alex23951/Paper"
-date-released: "2026-12-13"
+date-released: "2026-12-18"
 doi: "10.5281/zenodo.24925459"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24925459"
     description: "All versions (Zenodo concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25376929"
+    description: "Version 1.0.3"
   - type: doi
     value: "10.5281/zenodo.24969791"
     description: "Version 1.0.2"

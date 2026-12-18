@@ -63,11 +63,12 @@ The code, analyses, figures and first draft were produced with an AI assistant (
 author's direction; the article's Acknowledgements give the details.
 
 ## Releases
-- 1.0.3 (13 Dec 2026): one comparison added to the rates beside published rates (Table 4 of the article): the
-  pseudo-delta ended at a fixed slope of 8 mV/s against 1 of 27, the lower of the two counts that fit the published
-  specificity of Berruezo et al.; until then only the higher count, 2 of 27, was compared for that rule (one added
-  line in `code/added_controls.py`, `outputs/2026-12-13-added-comparison/`, plan addendum of 13 Dec 2026).
-  No number of release 1.0.2 changed.
+- 1.0.3 (code of 13 Dec 2026, released on 18 Dec 2026): one comparison added to the rates beside published rates
+  (Table 4 of the article): the pseudo-delta ended at a fixed slope of 8 mV/s against 1 of 27, the lower of the two
+  counts that fit the published specificity of Berruezo et al.; until then only the higher count, 2 of 27, was
+  compared for that rule (one added line in `code/added_controls.py`, `outputs/2026-12-13-added-comparison/`, plan
+  addendum of 13 Dec 2026). No number of release 1.0.2 changed.
+  Archive: https://doi.org/10.5281/zenodo.25376929.
 - 1.0.2 (8 Dec 2026): a post hoc check after a follow-up of the outside audit: the order of the package's two QRS
   ends, and the Daniels maximum deflection index with the later of the two (`code/posthoc_qrs_end_order_2026_12_08.py`,
   `outputs/2026-12-08-post-hoc/`, plan addendum of 8 Dec 2026). No number of release 1.0.1 changed.
@@ -85,7 +86,8 @@ Code: MIT (see `LICENSE`). Plan, outputs and documents: CC BY 4.0. The ECG data 
 
 ## Citation
 Please cite the article and this archive. Every release is archived at Zenodo; all versions:
-https://doi.org/10.5281/zenodo.24925459. Release 1.0.2: https://doi.org/10.5281/zenodo.24969791. Release 1.0.1:
-https://doi.org/10.5281/zenodo.24953583. Release 1.0.0: https://doi.org/10.5281/zenodo.24925460. See `CITATION.cff`.
+https://doi.org/10.5281/zenodo.24925459. Release 1.0.3: https://doi.org/10.5281/zenodo.25376929. Release 1.0.2:
+https://doi.org/10.5281/zenodo.24969791. Release 1.0.1: https://doi.org/10.5281/zenodo.24953583. Release 1.0.0:
+https://doi.org/10.5281/zenodo.24925460. See `CITATION.cff`.
 
 Repository: https://github.com/alex23951/Paper
